@@ -1,0 +1,6012 @@
+{
+ "cases": [
+  {
+   "id": "yUM8F",
+   "fen": "r1bq1rk1/ppp1bppp/2n2n2/4p1B1/4N1P1/3P1N1P/PPP2P2/R2QKB1R w KQ - 1 9",
+   "moves": [
+    "d1d2",
+    "f6e4",
+    "d3e4",
+    "c6d4",
+    "e1c1",
+    "d4f3",
+    "d2d8",
+    "e7g5",
+    "d8g5",
+    "f3g5"
+   ],
+   "san": [
+    "Qd2",
+    "Nxe4",
+    "dxe4",
+    "Nd4",
+    "O-O-O",
+    "Nxf3",
+    "Qxd8",
+    "Bxg5+",
+    "Qxg5",
+    "Nxg5"
+   ],
+   "finalFen": "r1b2rk1/ppp2ppp/8/4p1n1/4P1P1/7P/PPP2P2/2KR1B1R w - - 0 14",
+   "tags": [
+    "crushing",
+    "sacrifice",
+    "fork",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "yUM8F~m",
+   "fen": "r2qkb1r/ppp2p2/3p1n1p/4n1p1/4P1b1/2N2N2/PPP1BPPP/R1BQ1RK1 b kq - 1 9",
+   "moves": [
+    "d8d7",
+    "f3e5",
+    "d6e5",
+    "c3d5",
+    "e8c8",
+    "d5f6",
+    "d7d1",
+    "e2g4",
+    "d1g4",
+    "f6g4"
+   ],
+   "san": [
+    "Qd7",
+    "Nxe5",
+    "dxe5",
+    "Nd5",
+    "O-O-O",
+    "Nxf6",
+    "Qxd1",
+    "Bxg4+",
+    "Qxg4",
+    "Nxg4"
+   ],
+   "finalFen": "2kr1b1r/ppp2p2/7p/4p1p1/4P1N1/8/PPP2PPP/R1B2RK1 b - - 0 14",
+   "tags": [
+    "crushing",
+    "sacrifice",
+    "fork",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "wFGMa",
+   "fen": "4r1k1/1R3ppp/1N3n2/1bP5/1P6/3p3P/6P1/3R2K1 w - - 0 28",
+   "moves": [
+    "b6d5",
+    "f6d5",
+    "b7b5",
+    "d5c3",
+    "d1d3",
+    "c3b5"
+   ],
+   "san": [
+    "Nd5",
+    "Nxd5",
+    "Rxb5",
+    "Nc3",
+    "Rxd3",
+    "Nxb5"
+   ],
+   "finalFen": "4r1k1/5ppp/8/1nP5/1P6/3R3P/6P1/6K1 w - - 0 31",
+   "tags": [
+    "crushing",
+    "fork",
+    "long"
+   ]
+  },
+  {
+   "id": "wFGMa~m",
+   "fen": "3r2k1/6p1/3P3p/1p6/1Bp5/1n3N2/1r3PPP/4R1K1 b - - 0 28",
+   "moves": [
+    "b3d4",
+    "f3d4",
+    "b2b4",
+    "d4c6",
+    "d8d6",
+    "c6b4"
+   ],
+   "san": [
+    "Nd4",
+    "Nxd4",
+    "Rxb4",
+    "Nc6",
+    "Rxd6",
+    "Nxb4"
+   ],
+   "finalFen": "6k1/6p1/3r3p/1p6/1Np5/8/5PPP/4R1K1 b - - 0 31",
+   "tags": [
+    "crushing",
+    "fork",
+    "long"
+   ]
+  },
+  {
+   "id": "uf4XN",
+   "fen": "r4rk1/pp3pp1/7p/b2Pn3/4N3/6RQ/P4PPP/q1B1R1K1 b - - 8 26",
+   "moves": [
+    "a5e1",
+    "g3g7",
+    "g8g7",
+    "h3h6",
+    "g7g8",
+    "e4f6"
+   ],
+   "san": [
+    "Bxe1",
+    "Rxg7+",
+    "Kxg7",
+    "Qxh6+",
+    "Kg8",
+    "Nf6#"
+   ],
+   "finalFen": "r4rk1/pp3p2/5N1Q/3Pn3/8/8/P4PPP/q1B1b1K1 b - - 2 29",
+   "tags": [
+    "mateIn3",
+    "mate",
+    "attraction",
+    "sacrifice",
+    "kingsideAttack",
+    "long"
+   ]
+  },
+  {
+   "id": "uf4XN~m",
+   "fen": "Q1b1r1k1/p4ppp/6rq/4n3/B2pN3/7P/PP3PP1/R4RK1 w - - 8 26",
+   "moves": [
+    "a4e8",
+    "g6g2",
+    "g1g2",
+    "h6h3",
+    "g2g1",
+    "e5f3"
+   ],
+   "san": [
+    "Bxe8",
+    "Rxg2+",
+    "Kxg2",
+    "Qxh3+",
+    "Kg1",
+    "Nf3#"
+   ],
+   "finalFen": "Q1b1B1k1/p4ppp/8/8/3pN3/5n1q/PP3P2/R4RK1 w - - 2 29",
+   "tags": [
+    "mateIn3",
+    "mate",
+    "attraction",
+    "sacrifice",
+    "kingsideAttack",
+    "long"
+   ]
+  },
+  {
+   "id": "wRDRr",
+   "fen": "2kr1b1r/1p1b2pp/p1P1p2n/2P3N1/P4q2/5N2/4BKPP/R2Q3R b - - 2 18",
+   "moves": [
+    "d7c6",
+    "d1d8",
+    "c8d8",
+    "g5e6",
+    "d8c8",
+    "e6f4"
+   ],
+   "san": [
+    "Bxc6",
+    "Qxd8+",
+    "Kxd8",
+    "Nxe6+",
+    "Kc8",
+    "Nxf4"
+   ],
+   "finalFen": "2k2b1r/1p4pp/p1b4n/2P5/P4N2/5N2/4BKPP/R6R b - - 0 21",
+   "tags": [
+    "crushing",
+    "attraction",
+    "sacrifice",
+    "fork",
+    "long"
+   ]
+  },
+  {
+   "id": "wRDRr~m",
+   "fen": "r2q3r/4bkpp/5n2/p4Q2/2p3n1/P1p1P2N/1P1B2PP/2KR1B1R w - - 2 18",
+   "moves": [
+    "d2c3",
+    "d8d1",
+    "c1d1",
+    "g4e3",
+    "d1c1",
+    "e3f5"
+   ],
+   "san": [
+    "Bxc3",
+    "Qxd1+",
+    "Kxd1",
+    "Nxe3+",
+    "Kc1",
+    "Nxf5"
+   ],
+   "finalFen": "r6r/4bkpp/5n2/p4n2/2p5/P1B4N/1P4PP/2K2B1R w - - 0 21",
+   "tags": [
+    "crushing",
+    "attraction",
+    "sacrifice",
+    "fork",
+    "long"
+   ]
+  },
+  {
+   "id": "1NHUV",
+   "fen": "r1b2rk1/pppp1ppp/2n5/3Q2B1/2B5/2P2N2/P1q3PP/4RK1R b - - 1 14",
+   "moves": [
+    "d7d6",
+    "d5f7",
+    "f8f7",
+    "e1e8"
+   ],
+   "san": [
+    "d6",
+    "Qxf7+",
+    "Rxf7",
+    "Re8#"
+   ],
+   "finalFen": "r1b1R1k1/ppp2rpp/2np4/6B1/2B5/2P2N2/P1q3PP/5K1R b - - 1 16",
+   "tags": [
+    "mateIn2",
+    "mate",
+    "sacrifice",
+    "pin",
+    "kingsideAttack",
+    "short"
+   ]
+  },
+  {
+   "id": "1NHUV~m",
+   "fen": "4rk1r/p1Q3pp/2p2n2/2b5/3q2b1/2N5/PPPP1PPP/R1B2RK1 w - - 1 14",
+   "moves": [
+    "d2d3",
+    "d4f2",
+    "f1f2",
+    "e8e1"
+   ],
+   "san": [
+    "d3",
+    "Qxf2+",
+    "Rxf2",
+    "Re1#"
+   ],
+   "finalFen": "5k1r/p1Q3pp/2p2n2/2b5/6b1/2NP4/PPP2RPP/R1B1r1K1 w - - 1 16",
+   "tags": [
+    "mateIn2",
+    "mate",
+    "sacrifice",
+    "pin",
+    "kingsideAttack",
+    "short"
+   ]
+  },
+  {
+   "id": "1HDGN",
+   "fen": "3qr1k1/R4pbp/2p3p1/1p1p4/1P3Q2/2P1P3/3B2P1/7K b - - 0 33",
+   "moves": [
+    "d8b8",
+    "f4f7",
+    "g8h8",
+    "f7g7"
+   ],
+   "san": [
+    "Qb8",
+    "Qxf7+",
+    "Kh8",
+    "Qxg7#"
+   ],
+   "finalFen": "1q2r2k/R5Qp/2p3p1/1p1p4/1P6/2P1P3/3B2P1/7K b - - 0 35",
+   "tags": [
+    "mateIn2",
+    "mate",
+    "short"
+   ]
+  },
+  {
+   "id": "1HDGN~m",
+   "fen": "7k/3b2p1/2p1p3/1p3q2/1P1P4/2P3P1/r4PBP/3QR1K1 w - - 0 33",
+   "moves": [
+    "d1b1",
+    "f5f2",
+    "g1h1",
+    "f2g2"
+   ],
+   "san": [
+    "Qb1",
+    "Qxf2+",
+    "Kh1",
+    "Qxg2#"
+   ],
+   "finalFen": "7k/3b2p1/2p1p3/1p6/1P1P4/2P3P1/r5qP/1Q2R2K w - - 0 35",
+   "tags": [
+    "mateIn2",
+    "mate",
+    "short"
+   ]
+  },
+  {
+   "id": "1PljR",
+   "fen": "1R1r2k1/5ppp/p7/3q1P2/2pr1B2/3n2PP/4Q3/5RK1 b - - 4 30",
+   "moves": [
+    "d3f4",
+    "e2e8",
+    "d8e8",
+    "b8e8"
+   ],
+   "san": [
+    "Nxf4",
+    "Qe8+",
+    "Rxe8",
+    "Rxe8#"
+   ],
+   "finalFen": "4R1k1/5ppp/p7/3q1P2/2pr1n2/6PP/8/5RK1 b - - 0 32",
+   "tags": [
+    "mateIn2",
+    "mate",
+    "backRankMate",
+    "sacrifice",
+    "xRayAttack",
+    "short"
+   ]
+  },
+  {
+   "id": "1PljR~m",
+   "fen": "5rk1/4q3/3N2pp/2PR1b2/3Q1p2/P7/5PPP/1r1R2K1 w - - 4 30",
+   "moves": [
+    "d6f5",
+    "e7e1",
+    "d1e1",
+    "b1e1"
+   ],
+   "san": [
+    "Nxf5",
+    "Qe1+",
+    "Rxe1",
+    "Rxe1#"
+   ],
+   "finalFen": "5rk1/8/6pp/2PR1N2/3Q1p2/P7/5PPP/4r1K1 w - - 0 32",
+   "tags": [
+    "mateIn2",
+    "mate",
+    "backRankMate",
+    "sacrifice",
+    "xRayAttack",
+    "short"
+   ]
+  },
+  {
+   "id": "7frsv",
+   "fen": "4r1k1/pb3ppp/1p1b1n2/2pP4/4P1q1/2N5/PBQ2PPP/R4RK1 w - - 0 19",
+   "moves": [
+    "c2e2",
+    "d6h2",
+    "g1h2",
+    "g4h4",
+    "h2g1",
+    "f6g4",
+    "e2g4",
+    "h4g4"
+   ],
+   "san": [
+    "Qe2",
+    "Bxh2+",
+    "Kxh2",
+    "Qh4+",
+    "Kg1",
+    "Ng4",
+    "Qxg4",
+    "Qxg4"
+   ],
+   "finalFen": "4r1k1/pb3ppp/1p6/2pP4/4P1q1/2N5/PB3PP1/R4RK1 w - - 0 23",
+   "tags": [
+    "crushing",
+    "attraction",
+    "sacrifice",
+    "kingsideAttack",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "7frsv~m",
+   "fen": "r4rk1/pbq2ppp/2n5/4p1Q1/2Pp4/1P1B1N2/PB3PPP/4R1K1 b - - 0 19",
+   "moves": [
+    "c7e7",
+    "d3h7",
+    "g8h7",
+    "g5h5",
+    "h7g8",
+    "f3g5",
+    "e7g5",
+    "h5g5"
+   ],
+   "san": [
+    "Qe7",
+    "Bxh7+",
+    "Kxh7",
+    "Qh5+",
+    "Kg8",
+    "Ng5",
+    "Qxg5",
+    "Qxg5"
+   ],
+   "finalFen": "r4rk1/pb3pp1/2n5/4p1Q1/2Pp4/1P6/PB3PPP/4R1K1 b - - 0 23",
+   "tags": [
+    "crushing",
+    "attraction",
+    "sacrifice",
+    "kingsideAttack",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "2FSmI",
+   "fen": "r2q1rk1/pp3p2/4pn1R/8/3Q4/5N2/PPP2PPb/R5K1 w - - 0 19",
+   "moves": [
+    "g1h2",
+    "d8d4",
+    "f3d4",
+    "f6g4",
+    "h2g3",
+    "g4h6"
+   ],
+   "san": [
+    "Kxh2",
+    "Qxd4",
+    "Nxd4",
+    "Ng4+",
+    "Kg3",
+    "Nxh6"
+   ],
+   "finalFen": "r4rk1/pp3p2/4p2n/8/3N4/6K1/PPP2PP1/R7 w - - 0 22",
+   "tags": [
+    "crushing",
+    "fork",
+    "long"
+   ]
+  },
+  {
+   "id": "2FSmI~m",
+   "fen": "r5k1/ppp2ppB/5n2/3q4/8/4PN1r/PP3P2/R2Q1RK1 b - - 0 19",
+   "moves": [
+    "g8h7",
+    "d1d5",
+    "f6d5",
+    "f3g5",
+    "h7g6",
+    "g5h3"
+   ],
+   "san": [
+    "Kxh7",
+    "Qxd5",
+    "Nxd5",
+    "Ng5+",
+    "Kg6",
+    "Nxh3"
+   ],
+   "finalFen": "r7/ppp2pp1/6k1/3n4/8/4P2N/PP3P2/R4RK1 b - - 0 22",
+   "tags": [
+    "crushing",
+    "fork",
+    "long"
+   ]
+  },
+  {
+   "id": "6UjJO",
+   "fen": "r1bqnrk1/pp1n2p1/3bp1N1/3p1p2/2pP1P2/2P1PN1R/PP4PP/R1BQ2K1 b - - 1 15",
+   "moves": [
+    "f8f6",
+    "h3h8",
+    "g8f7",
+    "f3g5",
+    "f7g6",
+    "d1h5"
+   ],
+   "san": [
+    "Rf6",
+    "Rh8+",
+    "Kf7",
+    "Ng5+",
+    "Kxg6",
+    "Qh5#"
+   ],
+   "finalFen": "r1bqn2R/pp1n2p1/3bprk1/3p1pNQ/2pP1P2/2P1P3/PP4PP/R1B3K1 b - - 1 18",
+   "tags": [
+    "mateIn3",
+    "mate",
+    "sacrifice",
+    "kingsideAttack",
+    "long"
+   ]
+  },
+  {
+   "id": "6UjJO~m",
+   "fen": "r1bq2k1/pp4pp/2p1pn1r/2Pp1p2/3P1P2/3BP1n1/PP1N2P1/R1BQNRK1 w - - 1 15",
+   "moves": [
+    "f1f3",
+    "h6h1",
+    "g1f2",
+    "f6g4",
+    "f2g3",
+    "d8h4"
+   ],
+   "san": [
+    "Rf3",
+    "Rh1+",
+    "Kf2",
+    "Ng4+",
+    "Kxg3",
+    "Qh4#"
+   ],
+   "finalFen": "r1b3k1/pp4pp/2p1p3/2Pp1p2/3P1Pnq/3BPRK1/PP1N2P1/R1BQN2r w - - 1 18",
+   "tags": [
+    "mateIn3",
+    "mate",
+    "sacrifice",
+    "kingsideAttack",
+    "long"
+   ]
+  },
+  {
+   "id": "uHVch",
+   "fen": "4r3/1b4p1/p7/1p1Pp1kr/4Qp2/1B1R1RP1/PP3P1P/2q3K1 w - - 1 31",
+   "moves": [
+    "g1g2",
+    "h5h2",
+    "g2h2",
+    "e8h8",
+    "e4h7",
+    "h8h7",
+    "h2g2",
+    "c1h1"
+   ],
+   "san": [
+    "Kg2",
+    "Rxh2+",
+    "Kxh2",
+    "Rh8+",
+    "Qh7",
+    "Rxh7+",
+    "Kg2",
+    "Qh1#"
+   ],
+   "finalFen": "8/1b4pr/p7/1p1Pp1k1/5p2/1B1R1RP1/PP3PK1/7q w - - 2 35",
+   "tags": [
+    "mateIn4",
+    "mate",
+    "attraction",
+    "sacrifice",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "uHVch~m",
+   "fen": "2Q3k1/pp3p1p/1b1r1rp1/4qP2/1P1pP1KR/P7/1B4P1/4R3 b - - 1 31",
+   "moves": [
+    "g8g7",
+    "h4h7",
+    "g7h7",
+    "e1h1",
+    "e5h2",
+    "h1h2",
+    "h7g7",
+    "c8h8"
+   ],
+   "san": [
+    "Kg7",
+    "Rxh7+",
+    "Kxh7",
+    "Rh1+",
+    "Qh2",
+    "Rxh2+",
+    "Kg7",
+    "Qh8#"
+   ],
+   "finalFen": "7Q/pp3pk1/1b1r1rp1/5P2/1P1pP1K1/P7/1B4PR/8 b - - 2 35",
+   "tags": [
+    "mateIn4",
+    "mate",
+    "attraction",
+    "sacrifice",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "51K8X",
+   "fen": "r3r1k1/pp1n1pp1/2p3p1/3p4/3PnqPN/2P4P/PPQN1P2/4RRK1 w - - 2 18",
+   "moves": [
+    "h4g2",
+    "f4d2",
+    "c2d2",
+    "e4d2",
+    "e1e8",
+    "a8e8"
+   ],
+   "san": [
+    "Ng2",
+    "Qxd2",
+    "Qxd2",
+    "Nxd2",
+    "Rxe8+",
+    "Rxe8"
+   ],
+   "finalFen": "4r1k1/pp1n1pp1/2p3p1/3p4/3P2P1/2P4P/PP1n1PN1/5RK1 w - - 0 21",
+   "tags": [
+    "crushing",
+    "long"
+   ]
+  },
+  {
+   "id": "51K8X~m",
+   "fen": "4rrk1/ppqn1p2/2p4p/3pNQpn/3P4/2P3P1/PP1N1PP1/R3R1K1 b - - 2 18",
+   "moves": [
+    "h5g7",
+    "f5d7",
+    "c7d7",
+    "e5d7",
+    "e8e1",
+    "a1e1"
+   ],
+   "san": [
+    "Ng7",
+    "Qxd7",
+    "Qxd7",
+    "Nxd7",
+    "Rxe1+",
+    "Rxe1"
+   ],
+   "finalFen": "5rk1/pp1N1pn1/2p4p/3p2p1/3P4/2P3P1/PP1N1PP1/4R1K1 b - - 0 21",
+   "tags": [
+    "crushing",
+    "long"
+   ]
+  },
+  {
+   "id": "2pqYA",
+   "fen": "6k1/p6p/2r2bp1/1pp4r/5P2/3R2P1/P5BP/3R3K b - - 1 29",
+   "moves": [
+    "c5c4",
+    "d3d8",
+    "f6d8",
+    "d1d8",
+    "g8f7",
+    "g2c6"
+   ],
+   "san": [
+    "c4",
+    "Rd8+",
+    "Bxd8",
+    "Rxd8+",
+    "Kf7",
+    "Bxc6"
+   ],
+   "finalFen": "3R4/p4k1p/2B3p1/1p5r/2p2P2/6P1/P6P/7K b - - 0 32",
+   "tags": [
+    "crushing",
+    "sacrifice",
+    "long"
+   ]
+  },
+  {
+   "id": "2pqYA~m",
+   "fen": "3r3k/p5bp/3r2p1/5p2/1PP4R/2R2BP1/P6P/6K1 w - - 1 29",
+   "moves": [
+    "c4c5",
+    "d6d1",
+    "f3d1",
+    "d8d1",
+    "g1f2",
+    "g7c3"
+   ],
+   "san": [
+    "c5",
+    "Rd1+",
+    "Bxd1",
+    "Rxd1+",
+    "Kf2",
+    "Bxc3"
+   ],
+   "finalFen": "7k/p6p/6p1/2P2p2/1P5R/2b3P1/P4K1P/3r4 w - - 0 32",
+   "tags": [
+    "crushing",
+    "sacrifice",
+    "long"
+   ]
+  },
+  {
+   "id": "bIcc9",
+   "fen": "8/8/2R5/7P/2Pk4/p1r5/6P1/6K1 w - - 0 41",
+   "moves": [
+    "h5h6",
+    "a3a2",
+    "c6d6",
+    "d4c5",
+    "d6d1",
+    "c3b3",
+    "h6h7",
+    "b3b1",
+    "h7h8q",
+    "b1d1",
+    "g1h2",
+    "a2a1q"
+   ],
+   "san": [
+    "h6",
+    "a2",
+    "Rd6+",
+    "Kc5",
+    "Rd1",
+    "Rb3",
+    "h7",
+    "Rb1",
+    "h8=Q",
+    "Rxd1+",
+    "Kh2",
+    "a1=Q"
+   ],
+   "finalFen": "7Q/8/8/2k5/2P5/8/6PK/q2r4 w - - 0 47",
+   "tags": [
+    "crushing",
+    "advancedPawn",
+    "quietMove",
+    "defensiveMove",
+    "promotion",
+    "rookEndgame",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "bIcc9~m",
+   "fen": "6k1/6p1/P1R5/2pK4/7p/2r5/8/8 b - - 0 41",
+   "moves": [
+    "h4h3",
+    "a6a7",
+    "c3d3",
+    "d5c4",
+    "d3d8",
+    "c6b6",
+    "h3h2",
+    "b6b8",
+    "h2h1q",
+    "b8d8",
+    "g8h7",
+    "a7a8q"
+   ],
+   "san": [
+    "h3",
+    "a7",
+    "Rd3+",
+    "Kc4",
+    "Rd8",
+    "Rb6",
+    "h2",
+    "Rb8",
+    "h1=Q",
+    "Rxd8+",
+    "Kh7",
+    "a8=Q"
+   ],
+   "finalFen": "Q2R4/6pk/8/2p5/2K5/8/8/7q b - - 0 47",
+   "tags": [
+    "crushing",
+    "advancedPawn",
+    "quietMove",
+    "defensiveMove",
+    "promotion",
+    "rookEndgame",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "6MVFt",
+   "fen": "8/2P5/3K4/8/4pk2/2r3p1/R7/8 b - - 0 50",
+   "moves": [
+    "f4f3",
+    "a2a3",
+    "c3a3",
+    "c7c8q"
+   ],
+   "san": [
+    "Kf3",
+    "Ra3",
+    "Rxa3",
+    "c8=Q"
+   ],
+   "finalFen": "2Q5/8/3K4/8/4p3/r4kp1/8/8 b - - 0 52",
+   "tags": [
+    "crushing",
+    "deflection",
+    "advancedPawn",
+    "promotion",
+    "rookEndgame",
+    "short"
+   ]
+  },
+  {
+   "id": "6MVFt~m",
+   "fen": "8/r7/2R3P1/4PK2/8/3k4/2p5/8 w - - 0 50",
+   "moves": [
+    "f5f6",
+    "a7a6",
+    "c6a6",
+    "c2c1q"
+   ],
+   "san": [
+    "Kf6",
+    "Ra6",
+    "Rxa6",
+    "c1=Q"
+   ],
+   "finalFen": "8/8/R4KP1/4P3/8/3k4/8/2q5 w - - 0 52",
+   "tags": [
+    "crushing",
+    "deflection",
+    "advancedPawn",
+    "promotion",
+    "rookEndgame",
+    "short"
+   ]
+  },
+  {
+   "id": "5Winv",
+   "fen": "6k1/2Q2pp1/p5rp/3P4/2pn3r/5P1q/P1N2RPP/4R1K1 w - - 0 32",
+   "moves": [
+    "c2d4",
+    "h4d4",
+    "c7b8",
+    "g8h7"
+   ],
+   "san": [
+    "Nxd4",
+    "Rxd4",
+    "Qb8+",
+    "Kh7"
+   ],
+   "finalFen": "1Q6/5ppk/p5rp/3P4/2pr4/5P1q/P4RPP/4R1K1 w - - 2 34",
+   "tags": [
+    "crushing",
+    "pin",
+    "short"
+   ]
+  },
+  {
+   "id": "5Winv~m",
+   "fen": "4r1k1/p1n2rpp/5p1Q/2PN3R/3p4/P5RP/2q2PP1/6K1 b - - 0 32",
+   "moves": [
+    "c7d5",
+    "h5d5",
+    "c2b1",
+    "g1h2"
+   ],
+   "san": [
+    "Nxd5",
+    "Rxd5",
+    "Qb1+",
+    "Kh2"
+   ],
+   "finalFen": "4r1k1/p4rpp/5p1Q/2PR4/3p4/P5RP/5PPK/1q6 b - - 2 34",
+   "tags": [
+    "crushing",
+    "pin",
+    "short"
+   ]
+  },
+  {
+   "id": "i6rNU",
+   "fen": "1R6/1P4p1/8/6k1/4K3/1r4pP/8/8 w - - 0 39",
+   "moves": [
+    "h3h4",
+    "g5g4"
+   ],
+   "san": [
+    "h4+",
+    "Kg4"
+   ],
+   "finalFen": "1R6/1P4p1/8/8/4K1kP/1r4p1/8/8 w - - 1 40",
+   "tags": [
+    "crushing",
+    "defensiveMove",
+    "rookEndgame",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "i6rNU~m",
+   "fen": "8/8/1R4Pp/4k3/6K1/8/1p4P1/1r6 b - - 0 39",
+   "moves": [
+    "h6h5",
+    "g4g5"
+   ],
+   "san": [
+    "h5+",
+    "Kg5"
+   ],
+   "finalFen": "8/8/1R4P1/4k1Kp/8/8/1p4P1/1r6 b - - 1 40",
+   "tags": [
+    "crushing",
+    "defensiveMove",
+    "rookEndgame",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "P6RR5",
+   "fen": "3rk3/1RRn4/3r1p2/3pp3/8/2P1B3/5KP1/8 b - - 3 33",
+   "moves": [
+    "d8b8",
+    "c7d7",
+    "d6d7",
+    "b7b8"
+   ],
+   "san": [
+    "Rb8",
+    "Rxd7",
+    "Rxd7",
+    "Rxb8+"
+   ],
+   "finalFen": "1R2k3/3r4/5p2/3pp3/8/2P1B3/5KP1/8 b - - 0 35",
+   "tags": [
+    "crushing",
+    "capturingDefender",
+    "short"
+   ]
+  },
+  {
+   "id": "P6RR5~m",
+   "fen": "8/5kp1/2p1b3/8/3PP3/3R1P2/1rrN4/3RK3 w - - 3 33",
+   "moves": [
+    "d1b1",
+    "c2d2",
+    "d3d2",
+    "b2b1"
+   ],
+   "san": [
+    "Rb1",
+    "Rxd2",
+    "Rxd2",
+    "Rxb1+"
+   ],
+   "finalFen": "8/5kp1/2p1b3/8/3PP3/5P2/3R4/1r2K3 w - - 0 35",
+   "tags": [
+    "crushing",
+    "capturingDefender",
+    "short"
+   ]
+  },
+  {
+   "id": "gfj87",
+   "fen": "2rqk2r/pp2ppbp/1n1p2p1/3P4/2P5/2N1B3/PP2QPPP/R4RK1 b k - 0 14",
+   "moves": [
+    "c8c4",
+    "e3b6",
+    "d8b6",
+    "e2c4"
+   ],
+   "san": [
+    "Rxc4",
+    "Bxb6",
+    "Qxb6",
+    "Qxc4"
+   ],
+   "finalFen": "4k2r/pp2ppbp/1q1p2p1/3P4/2Q5/2N5/PP3PPP/R4RK1 b k - 0 16",
+   "tags": [
+    "crushing",
+    "intermezzo",
+    "capturingDefender",
+    "short"
+   ]
+  },
+  {
+   "id": "gfj87~m",
+   "fen": "r4rk1/pp2qppp/2n1b3/2p5/3p4/1N1P2P1/PP2PPBP/2RQK2R w K - 0 14",
+   "moves": [
+    "c1c5",
+    "e6b3",
+    "d1b3",
+    "e7c5"
+   ],
+   "san": [
+    "Rxc5",
+    "Bxb3",
+    "Qxb3",
+    "Qxc5"
+   ],
+   "finalFen": "r4rk1/pp3ppp/2n5/2q5/3p4/1Q1P2P1/PP2PPBP/4K2R w K - 0 16",
+   "tags": [
+    "crushing",
+    "intermezzo",
+    "capturingDefender",
+    "short"
+   ]
+  },
+  {
+   "id": "i73wX",
+   "fen": "2r3k1/1p4bp/pq2p1p1/3pr3/4nPP1/2N4P/PPPB3K/1R1Q1R2 b - - 2 22",
+   "moves": [
+    "e4c3",
+    "b2c3",
+    "b6b1",
+    "d1b1"
+   ],
+   "san": [
+    "Nxc3",
+    "bxc3",
+    "Qxb1",
+    "Qxb1"
+   ],
+   "finalFen": "2r3k1/1p4bp/p3p1p1/3pr3/5PP1/2P4P/P1PB3K/1Q3R2 b - - 0 24",
+   "tags": [
+    "crushing",
+    "short"
+   ]
+  },
+  {
+   "id": "i73wX~m",
+   "fen": "1r1q1r2/pppb3k/2n4p/4Npp1/3PR3/PQ2P1P1/1P4BP/2R3K1 w - - 2 22",
+   "moves": [
+    "e5c6",
+    "b7c6",
+    "b3b8",
+    "d8b8"
+   ],
+   "san": [
+    "Nxc6",
+    "bxc6",
+    "Qxb8",
+    "Qxb8"
+   ],
+   "finalFen": "1q3r2/p1pb3k/2p4p/5pp1/3PR3/P3P1P1/1P4BP/2R3K1 w - - 0 24",
+   "tags": [
+    "crushing",
+    "short"
+   ]
+  },
+  {
+   "id": "0PQep",
+   "fen": "6q1/p6p/6p1/4k3/1P2N3/2B2P2/4K1P1/8 b - - 3 43",
+   "moves": [
+    "e5d5",
+    "e4f6",
+    "d5c4",
+    "f6g8"
+   ],
+   "san": [
+    "Kd5",
+    "Nf6+",
+    "Kc4",
+    "Nxg8"
+   ],
+   "finalFen": "6N1/p6p/6p1/8/1Pk5/2B2P2/4K1P1/8 b - - 0 45",
+   "tags": [
+    "crushing",
+    "fork",
+    "short"
+   ]
+  },
+  {
+   "id": "0PQep~m",
+   "fen": "8/4k1p1/2b2p2/1p2n3/4K3/6P1/P6P/6Q1 w - - 3 43",
+   "moves": [
+    "e4d4",
+    "e5f3",
+    "d4c5",
+    "f3g1"
+   ],
+   "san": [
+    "Kd4",
+    "Nf3+",
+    "Kc5",
+    "Nxg1"
+   ],
+   "finalFen": "8/4k1p1/2b2p2/1pK5/8/6P1/P6P/6n1 w - - 0 45",
+   "tags": [
+    "crushing",
+    "fork",
+    "short"
+   ]
+  },
+  {
+   "id": "0O5RW",
+   "fen": "rnb1k2r/p1B2ppp/4p3/1Bb5/8/4P3/PP1K1PPP/nN4NR b kq - 0 12",
+   "moves": [
+    "b8d7",
+    "b5c6",
+    "c8a6",
+    "c6a8",
+    "c5b4",
+    "b1c3"
+   ],
+   "san": [
+    "Nd7",
+    "Bc6",
+    "Ba6",
+    "Bxa8",
+    "Bb4+",
+    "Nc3"
+   ],
+   "finalFen": "B3k2r/p1Bn1ppp/b3p3/8/1b6/2N1P3/PP1K1PPP/n5NR b k - 2 15",
+   "tags": [
+    "crushing",
+    "defensiveMove",
+    "trappedPiece",
+    "long"
+   ]
+  },
+  {
+   "id": "0O5RW~m",
+   "fen": "Nn4nr/pp1k1ppp/4p3/8/1bB5/4P3/P1b2PPP/RNB1K2R w KQ - 0 12",
+   "moves": [
+    "b1d2",
+    "b4c3",
+    "c1a3",
+    "c3a1",
+    "c4b5",
+    "b8c6"
+   ],
+   "san": [
+    "Nd2",
+    "Bc3",
+    "Ba3",
+    "Bxa1",
+    "Bb5+",
+    "Nc6"
+   ],
+   "finalFen": "N5nr/pp1k1ppp/2n1p3/1B6/8/B3P3/P1bN1PPP/b3K2R w K - 2 15",
+   "tags": [
+    "crushing",
+    "defensiveMove",
+    "trappedPiece",
+    "long"
+   ]
+  },
+  {
+   "id": "1NxIN",
+   "fen": "r3k2r/p2q1ppp/4pn2/1Qp5/8/4P3/PP1N1PPP/R3K2R w KQkq - 2 16",
+   "moves": [
+    "b5c5",
+    "d7d2",
+    "e1d2",
+    "f6e4",
+    "d2e2",
+    "e4c5"
+   ],
+   "san": [
+    "Qxc5",
+    "Qxd2+",
+    "Kxd2",
+    "Ne4+",
+    "Ke2",
+    "Nxc5"
+   ],
+   "finalFen": "r3k2r/p4ppp/4p3/2n5/8/4P3/PP2KPPP/R6R w kq - 0 19",
+   "tags": [
+    "crushing",
+    "attraction",
+    "sacrifice",
+    "fork",
+    "long"
+   ]
+  },
+  {
+   "id": "1NxIN~m",
+   "fen": "r3k2r/pp1n1ppp/4p3/8/1qP5/4PN2/P2Q1PPP/R3K2R b KQkq - 2 16",
+   "moves": [
+    "b4c4",
+    "d2d7",
+    "e8d7",
+    "f3e5",
+    "d7e7",
+    "e5c4"
+   ],
+   "san": [
+    "Qxc4",
+    "Qxd7+",
+    "Kxd7",
+    "Ne5+",
+    "Ke7",
+    "Nxc4"
+   ],
+   "finalFen": "r6r/pp2kppp/4p3/8/2N5/4P3/P4PPP/R3K2R b KQ - 0 19",
+   "tags": [
+    "crushing",
+    "attraction",
+    "sacrifice",
+    "fork",
+    "long"
+   ]
+  },
+  {
+   "id": "6ppA2",
+   "fen": "8/p7/1p6/2p5/P6P/2P2Nk1/1r4P1/4R1K1 w - - 1 39",
+   "moves": [
+    "f3d2",
+    "b2d2",
+    "h4h5",
+    "d2g2"
+   ],
+   "san": [
+    "Nd2",
+    "Rxd2",
+    "h5",
+    "Rxg2+"
+   ],
+   "finalFen": "8/p7/1p6/2p4P/P7/2P3k1/6r1/4R1K1 w - - 0 41",
+   "tags": [
+    "crushing",
+    "hangingPiece",
+    "short"
+   ]
+  },
+  {
+   "id": "6ppA2~m",
+   "fen": "4r1k1/1R4p1/2p2nK1/p6p/2P5/1P6/P7/8 b - - 1 39",
+   "moves": [
+    "f6d7",
+    "b7d7",
+    "h5h4",
+    "d7g7"
+   ],
+   "san": [
+    "Nd7",
+    "Rxd7",
+    "h4",
+    "Rxg7+"
+   ],
+   "finalFen": "4r1k1/6R1/2p3K1/p7/2P4p/1P6/P7/8 b - - 0 41",
+   "tags": [
+    "crushing",
+    "hangingPiece",
+    "short"
+   ]
+  },
+  {
+   "id": "bypCs",
+   "fen": "rnbq1b1r/p1k1pQp1/2p4p/1p1nP1p1/2pP4/2N3B1/PP3P1P/R3KBNR w KQ - 5 14",
+   "moves": [
+    "c3d5",
+    "d8d5",
+    "f7d5",
+    "c6d5"
+   ],
+   "san": [
+    "Nxd5+",
+    "Qxd5",
+    "Qxd5",
+    "cxd5"
+   ],
+   "finalFen": "rnb2b1r/p1k1p1p1/7p/1p1pP1p1/2pP4/6B1/PP3P1P/R3KBNR w KQ - 0 16",
+   "tags": [
+    "crushing",
+    "short"
+   ]
+  },
+  {
+   "id": "bypCs~m",
+   "fen": "r3kbnr/pp3p1p/2n3b1/2Pp4/1P1Np1P1/2P4P/P1K1PqP1/RNBQ1B1R b kq - 5 14",
+   "moves": [
+    "c6d4",
+    "d1d4",
+    "f2d4",
+    "c3d4"
+   ],
+   "san": [
+    "Nxd4+",
+    "Qxd4",
+    "Qxd4",
+    "cxd4"
+   ],
+   "finalFen": "r3kbnr/pp3p1p/6b1/2Pp4/1P1Pp1P1/7P/P1K1P1P1/RNB2B1R b kq - 0 16",
+   "tags": [
+    "crushing",
+    "short"
+   ]
+  },
+  {
+   "id": "qgSLr",
+   "fen": "2r3k1/6p1/p2q1rRp/3pp3/3P1p1R/3Q3P/PP3PP1/6K1 w - - 0 31",
+   "moves": [
+    "g6f6",
+    "d6f6",
+    "h4h5",
+    "e5e4",
+    "d3b3",
+    "g7g5",
+    "b3d5",
+    "f6f7",
+    "d5e4",
+    "c8c1",
+    "g1h2",
+    "f7h5"
+   ],
+   "san": [
+    "Rxf6",
+    "Qxf6",
+    "Rh5",
+    "e4",
+    "Qb3",
+    "g5",
+    "Qxd5+",
+    "Qf7",
+    "Qxe4",
+    "Rc1+",
+    "Kh2",
+    "Qxh5"
+   ],
+   "finalFen": "6k1/8/p6p/6pq/3PQp2/7P/PP3PPK/2r5 w - - 0 37",
+   "tags": [
+    "crushing",
+    "quietMove",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "qgSLr~m",
+   "fen": "6k1/pp3pp1/3q3p/3p1P1r/3PP3/P2Q1RrP/6P1/2R3K1 b - - 0 31",
+   "moves": [
+    "g3f3",
+    "d3f3",
+    "h5h4",
+    "e4e5",
+    "d6b6",
+    "g2g4",
+    "b6d4",
+    "f3f2",
+    "d4e5",
+    "c1c8",
+    "g8h7",
+    "f2h4"
+   ],
+   "san": [
+    "Rxf3",
+    "Qxf3",
+    "Rh4",
+    "e5",
+    "Qb6",
+    "g4",
+    "Qxd4+",
+    "Qf2",
+    "Qxe5",
+    "Rc8+",
+    "Kh7",
+    "Qxh4"
+   ],
+   "finalFen": "2R5/pp3ppk/7p/3pqP2/6PQ/P6P/8/6K1 b - - 0 37",
+   "tags": [
+    "crushing",
+    "quietMove",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "2eqdQ",
+   "fen": "r4rk1/pp2qppp/5p2/1b1p4/1b1Q4/2N1B3/PPP2PPP/2KR3R b - - 7 13",
+   "moves": [
+    "b4c5",
+    "d4c5",
+    "e7c5",
+    "e3c5"
+   ],
+   "san": [
+    "Bc5",
+    "Qxc5",
+    "Qxc5",
+    "Bxc5"
+   ],
+   "finalFen": "r4rk1/pp3ppp/5p2/1bBp4/8/2N5/PPP2PPP/2KR3R b - - 0 15",
+   "tags": [
+    "crushing",
+    "short"
+   ]
+  },
+  {
+   "id": "2eqdQ~m",
+   "fen": "2kr3r/ppp2ppp/2n1b3/1B1q4/1B1P4/5P2/PP2QPPP/R4RK1 w - - 7 13",
+   "moves": [
+    "b5c4",
+    "d5c4",
+    "e2c4",
+    "e6c4"
+   ],
+   "san": [
+    "Bc4",
+    "Qxc4",
+    "Qxc4",
+    "Bxc4"
+   ],
+   "finalFen": "2kr3r/ppp2ppp/2n5/8/1BbP4/5P2/PP3PPP/R4RK1 w - - 0 15",
+   "tags": [
+    "crushing",
+    "short"
+   ]
+  },
+  {
+   "id": "QNrtc",
+   "fen": "r2qr1k1/5p1p/pn3bp1/1p6/3P2bN/1P1B2PP/PB3PQ1/R3R1K1 b - - 0 19",
+   "moves": [
+    "f6d4",
+    "e1e8",
+    "d8e8",
+    "b2d4"
+   ],
+   "san": [
+    "Bxd4",
+    "Rxe8+",
+    "Qxe8",
+    "Bxd4"
+   ],
+   "finalFen": "r3q1k1/5p1p/pn4p1/1p6/3B2bN/1P1B2PP/P4PQ1/R5K1 b - - 0 21",
+   "tags": [
+    "crushing",
+    "kingsideAttack",
+    "short"
+   ]
+  },
+  {
+   "id": "QNrtc~m",
+   "fen": "r3r1k1/pb3pq1/1p1b2pp/3p2Bn/1P6/PN3BP1/5P1P/R2QR1K1 w - - 0 19",
+   "moves": [
+    "f3d5",
+    "e8e1",
+    "d1e1",
+    "b7d5"
+   ],
+   "san": [
+    "Bxd5",
+    "Rxe1+",
+    "Qxe1",
+    "Bxd5"
+   ],
+   "finalFen": "r5k1/p4pq1/1p1b2pp/3b2Bn/1P6/PN4P1/5P1P/R3Q1K1 w - - 0 21",
+   "tags": [
+    "crushing",
+    "kingsideAttack",
+    "short"
+   ]
+  },
+  {
+   "id": "J72FN",
+   "fen": "6k1/7p/3R2p1/8/5p2/P4P2/1P1N2PP/3r1nK1 w - - 0 33",
+   "moves": [
+    "d2e4",
+    "f1d2",
+    "g1f2",
+    "d2e4"
+   ],
+   "san": [
+    "Ne4",
+    "Nd2+",
+    "Kf2",
+    "Nxe4+"
+   ],
+   "finalFen": "6k1/7p/3R2p1/8/4np2/P4P2/1P3KPP/3r4 w - - 0 35",
+   "tags": [
+    "crushing",
+    "discoveredAttack",
+    "short"
+   ]
+  },
+  {
+   "id": "J72FN~m",
+   "fen": "3R1Nk1/1p1n2pp/p4p2/5P2/8/3r2P1/7P/6K1 b - - 0 33",
+   "moves": [
+    "d7e5",
+    "f8d7",
+    "g8f7",
+    "d7e5"
+   ],
+   "san": [
+    "Ne5",
+    "Nd7+",
+    "Kf7",
+    "Nxe5+"
+   ],
+   "finalFen": "3R4/1p3kpp/p4p2/4NP2/8/3r2P1/7P/6K1 b - - 0 35",
+   "tags": [
+    "crushing",
+    "discoveredAttack",
+    "short"
+   ]
+  },
+  {
+   "id": "00ZSZ",
+   "fen": "3r4/6pp/pNnNpk2/1p6/3pR3/8/PPP2PPK/8 w - - 4 32",
+   "moves": [
+    "e4f4",
+    "f6e5",
+    "d6f7",
+    "e5f4",
+    "f7d8",
+    "c6d8"
+   ],
+   "san": [
+    "Rf4+",
+    "Ke5",
+    "Nf7+",
+    "Kxf4",
+    "Nxd8",
+    "Nxd8"
+   ],
+   "finalFen": "3n4/6pp/pN2p3/1p6/3p1k2/8/PPP2PPK/8 w - - 0 35",
+   "tags": [
+    "crushing",
+    "defensiveMove",
+    "fork",
+    "long"
+   ]
+  },
+  {
+   "id": "00ZSZ~m",
+   "fen": "8/ppp2ppk/8/3Pr3/1P6/PnNnPK2/6PP/3R4 b - - 4 32",
+   "moves": [
+    "e5f5",
+    "f3e4",
+    "d3f2",
+    "e4f5",
+    "f2d1",
+    "c3d1"
+   ],
+   "san": [
+    "Rf5+",
+    "Ke4",
+    "Nf2+",
+    "Kxf5",
+    "Nxd1",
+    "Nxd1"
+   ],
+   "finalFen": "8/ppp2ppk/8/3P1K2/1P6/Pn2P3/6PP/3N4 b - - 0 35",
+   "tags": [
+    "crushing",
+    "defensiveMove",
+    "fork",
+    "long"
+   ]
+  },
+  {
+   "id": "q0ot7",
+   "fen": "3q1rk1/1p1bbppp/8/1PrQP3/8/5N2/1B3PPP/R4RK1 w - - 1 26",
+   "moves": [
+    "d5b7",
+    "c5b5",
+    "b7a6",
+    "b5b2"
+   ],
+   "san": [
+    "Qxb7",
+    "Rxb5",
+    "Qa6",
+    "Rxb2"
+   ],
+   "finalFen": "3q1rk1/3bbppp/Q7/4P3/8/5N2/1r3PPP/R4RK1 w - - 0 28",
+   "tags": [
+    "crushing",
+    "short"
+   ]
+  },
+  {
+   "id": "q0ot7~m",
+   "fen": "r4rk1/1b3ppp/5n2/8/1pRqp3/8/1P1BBPPP/3Q1RK1 b - - 1 26",
+   "moves": [
+    "d4b2",
+    "c4b4",
+    "b2a3",
+    "b4b7"
+   ],
+   "san": [
+    "Qxb2",
+    "Rxb4",
+    "Qa3",
+    "Rxb7"
+   ],
+   "finalFen": "r4rk1/1R3ppp/5n2/8/4p3/q7/3BBPPP/3Q1RK1 b - - 0 28",
+   "tags": [
+    "crushing",
+    "short"
+   ]
+  },
+  {
+   "id": "nPqjh",
+   "fen": "r4rk1/pp1nppbp/3p1n2/q4p2/8/N1P1PP2/PP1BB1PP/2RQ1RK1 b - - 0 13",
+   "moves": [
+    "b7b6",
+    "e2b5",
+    "a7a6",
+    "c3c4",
+    "a5a3",
+    "b2a3"
+   ],
+   "san": [
+    "b6",
+    "Bb5",
+    "a6",
+    "c4",
+    "Qxa3",
+    "bxa3"
+   ],
+   "finalFen": "r4rk1/3nppbp/pp1p1n2/1B3p2/2P5/P3PP2/P2B2PP/2RQ1RK1 b - - 0 16",
+   "tags": [
+    "crushing",
+    "quietMove",
+    "trappedPiece",
+    "long"
+   ]
+  },
+  {
+   "id": "nPqjh~m",
+   "fen": "2rq1rk1/pp1bb1pp/n1p1pp2/8/Q4P2/3P1N2/PP1NPPBP/R4RK1 w - - 0 13",
+   "moves": [
+    "b2b3",
+    "e7b4",
+    "a2a3",
+    "c6c5",
+    "a4a6",
+    "b7a6"
+   ],
+   "san": [
+    "b3",
+    "Bb4",
+    "a3",
+    "c5",
+    "Qxa6",
+    "bxa6"
+   ],
+   "finalFen": "2rq1rk1/p2b2pp/p3pp2/2p5/1b3P2/PP1P1N2/3NPPBP/R4RK1 w - - 0 16",
+   "tags": [
+    "crushing",
+    "quietMove",
+    "trappedPiece",
+    "long"
+   ]
+  },
+  {
+   "id": "pjqyb",
+   "fen": "r1b1k3/1pp4R/3p4/p2P4/2P5/8/PP2pKPP/8 b - - 1 34",
+   "moves": [
+    "c8f5",
+    "h7h8",
+    "e8e7",
+    "h8a8",
+    "e2e1q",
+    "f2e1"
+   ],
+   "san": [
+    "Bf5",
+    "Rh8+",
+    "Ke7",
+    "Rxa8",
+    "e1=Q+",
+    "Kxe1"
+   ],
+   "finalFen": "R7/1pp1k3/3p4/p2P1b2/2P5/8/PP4PP/4K3 b - - 0 37",
+   "tags": [
+    "crushing",
+    "skewer",
+    "long"
+   ]
+  },
+  {
+   "id": "pjqyb~m",
+   "fen": "8/pp2Pkpp/8/2p5/P2p4/3P4/1PP4r/R1B1K3 w - - 1 34",
+   "moves": [
+    "c1f4",
+    "h2h1",
+    "e1e2",
+    "h1a1",
+    "e7e8q",
+    "f7e8"
+   ],
+   "san": [
+    "Bf4",
+    "Rh1+",
+    "Ke2",
+    "Rxa1",
+    "e8=Q+",
+    "Kxe8"
+   ],
+   "finalFen": "4k3/pp4pp/8/2p5/P2p1B2/3P4/1PP1K3/r7 w - - 0 37",
+   "tags": [
+    "crushing",
+    "skewer",
+    "long"
+   ]
+  },
+  {
+   "id": "pqkqG",
+   "fen": "rnb1k2r/ppppqppp/8/2b4n/4P1N1/2N5/PPPP1PPP/R1BQKB1R w KQkq - 3 6",
+   "moves": [
+    "f2f3",
+    "e7h4",
+    "g2g3",
+    "h5g3",
+    "h2g3",
+    "h4h1"
+   ],
+   "san": [
+    "f3",
+    "Qh4+",
+    "g3",
+    "Nxg3",
+    "hxg3",
+    "Qxh1"
+   ],
+   "finalFen": "rnb1k2r/pppp1ppp/8/2b5/4P1N1/2N2PP1/PPPP4/R1BQKB1q w Qkq - 0 9",
+   "tags": [
+    "crushing",
+    "trappedPiece",
+    "long"
+   ]
+  },
+  {
+   "id": "pqkqG~m",
+   "fen": "r1bqkb1r/pppp1ppp/2n5/4p1n1/2B4N/8/PPPPQPPP/RNB1K2R b KQkq - 3 6",
+   "moves": [
+    "f7f6",
+    "e2h5",
+    "g7g6",
+    "h4g6",
+    "h7g6",
+    "h5h8"
+   ],
+   "san": [
+    "f6",
+    "Qh5+",
+    "g6",
+    "Nxg6",
+    "hxg6",
+    "Qxh8"
+   ],
+   "finalFen": "r1bqkb1Q/pppp4/2n2pp1/4p1n1/2B5/8/PPPP1PPP/RNB1K2R b KQq - 0 9",
+   "tags": [
+    "crushing",
+    "trappedPiece",
+    "long"
+   ]
+  },
+  {
+   "id": "23J63",
+   "fen": "2r2rk1/3bbpp1/p2p1n1p/1p1Pp3/4P3/5QNP/PPq2PPN/R1B1R1K1 w - - 6 19",
+   "moves": [
+    "e1e2",
+    "c2d1",
+    "h2f1",
+    "c8c1",
+    "a1c1",
+    "d1c1"
+   ],
+   "san": [
+    "Re2",
+    "Qd1+",
+    "Nhf1",
+    "Rxc1",
+    "Rxc1",
+    "Qxc1"
+   ],
+   "finalFen": "5rk1/3bbpp1/p2p1n1p/1p1Pp3/4P3/5QNP/PP2RPP1/2q2NK1 w - - 0 22",
+   "tags": [
+    "crushing",
+    "discoveredAttack",
+    "long"
+   ]
+  },
+  {
+   "id": "23J63~m",
+   "fen": "r1b1r1k1/ppQ2ppn/5qnp/4p3/1P1pP3/P2P1N1P/3BBPP1/2R2RK1 b - - 6 19",
+   "moves": [
+    "e8e7",
+    "c7d8",
+    "h7f8",
+    "c1c8",
+    "a8c8",
+    "d8c8"
+   ],
+   "san": [
+    "Re7",
+    "Qd8+",
+    "Nhf8",
+    "Rxc8",
+    "Rxc8",
+    "Qxc8"
+   ],
+   "finalFen": "2Q2nk1/pp2rpp1/5qnp/4p3/1P1pP3/P2P1N1P/3BBPP1/5RK1 b - - 0 22",
+   "tags": [
+    "crushing",
+    "discoveredAttack",
+    "long"
+   ]
+  },
+  {
+   "id": "2NQ68",
+   "fen": "3qr1k1/p5pp/1p3n2/3p2P1/2rQ4/5B1P/PBb2P2/2R2RK1 w - - 1 21",
+   "moves": [
+    "f3d5",
+    "d8d5",
+    "d4d5",
+    "f6d5"
+   ],
+   "san": [
+    "Bxd5+",
+    "Qxd5",
+    "Qxd5+",
+    "Nxd5"
+   ],
+   "finalFen": "4r1k1/p5pp/1p6/3n2P1/2r5/7P/PBb2P2/2R2RK1 w - - 0 23",
+   "tags": [
+    "crushing",
+    "short"
+   ]
+  },
+  {
+   "id": "2NQ68~m",
+   "fen": "2r2rk1/pbB2p2/5b1p/2Rq4/3P2p1/1P3N2/P5PP/3QR1K1 b - - 1 21",
+   "moves": [
+    "f6d4",
+    "d1d4",
+    "d5d4",
+    "f3d4"
+   ],
+   "san": [
+    "Bxd4+",
+    "Qxd4",
+    "Qxd4+",
+    "Nxd4"
+   ],
+   "finalFen": "2r2rk1/pbB2p2/7p/2R5/3N2p1/1P6/P5PP/4R1K1 b - - 0 23",
+   "tags": [
+    "crushing",
+    "short"
+   ]
+  },
+  {
+   "id": "RBAaK",
+   "fen": "rnbqkbnr/pp3ppp/2p1p3/1N2N3/1B1P4/5Q2/P1P2PPP/1R2KB1R b Kkq - 3 12",
+   "moves": [
+    "f7f6",
+    "f3h5",
+    "g7g6",
+    "e5g6",
+    "h7g6",
+    "h5h8",
+    "f8b4",
+    "b1b4"
+   ],
+   "san": [
+    "f6",
+    "Qh5+",
+    "g6",
+    "Nxg6",
+    "hxg6",
+    "Qxh8",
+    "Bxb4+",
+    "Rxb4"
+   ],
+   "finalFen": "rnbqk1nQ/pp6/2p1ppp1/1N6/1R1P4/8/P1P2PPP/4KB1R b Kq - 0 16",
+   "tags": [
+    "crushing",
+    "trappedPiece",
+    "pin",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "RBAaK~m",
+   "fen": "1r2kb1r/p1p2ppp/5q2/1b1p4/1n2n3/2P1P3/PP3PPP/RNBQKBNR w KQk - 3 12",
+   "moves": [
+    "f2f3",
+    "f6h4",
+    "g2g3",
+    "e4g3",
+    "h2g3",
+    "h4h1",
+    "f1b5",
+    "b8b5"
+   ],
+   "san": [
+    "f3",
+    "Qh4+",
+    "g3",
+    "Nxg3",
+    "hxg3",
+    "Qxh1",
+    "Bxb5+",
+    "Rxb5"
+   ],
+   "finalFen": "4kb1r/p1p2ppp/8/1r1p4/1n6/2P1PPP1/PP6/RNBQK1Nq w Qk - 0 16",
+   "tags": [
+    "crushing",
+    "trappedPiece",
+    "pin",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "yKXxP",
+   "fen": "2kr4/Qp3ppp/1p1q1n2/4r3/8/8/PPP1B1PP/2K1R2R w - - 0 19",
+   "moves": [
+    "e2d3",
+    "e5a5",
+    "a7a5",
+    "b6a5"
+   ],
+   "san": [
+    "Bd3",
+    "Ra5",
+    "Qxa5",
+    "bxa5"
+   ],
+   "finalFen": "2kr4/1p3ppp/3q1n2/p7/8/3B4/PPP3PP/2K1R2R w - - 0 21",
+   "tags": [
+    "crushing",
+    "trappedPiece",
+    "short"
+   ]
+  },
+  {
+   "id": "yKXxP~m",
+   "fen": "2k1r2r/ppp1b1pp/8/8/4R3/1P1Q1N2/qP3PPP/2KR4 b - - 0 19",
+   "moves": [
+    "e7d6",
+    "e4a4",
+    "a2a4",
+    "b3a4"
+   ],
+   "san": [
+    "Bd6",
+    "Ra4",
+    "Qxa4",
+    "bxa4"
+   ],
+   "finalFen": "2k1r2r/ppp3pp/3b4/8/P7/3Q1N2/1P3PPP/2KR4 b - - 0 21",
+   "tags": [
+    "crushing",
+    "trappedPiece",
+    "short"
+   ]
+  },
+  {
+   "id": "ybteL",
+   "fen": "1r3rk1/4qppp/p1P1p3/Qp2P3/2n5/1R3BP1/P4P1P/1R4K1 w - - 3 30",
+   "moves": [
+    "a5a6",
+    "b8b6",
+    "a6b6",
+    "c4b6"
+   ],
+   "san": [
+    "Qxa6",
+    "Rb6",
+    "Qxb6",
+    "Nxb6"
+   ],
+   "finalFen": "5rk1/4qppp/1nP1p3/1p2P3/8/1R3BP1/P4P1P/1R4K1 w - - 0 32",
+   "tags": [
+    "crushing",
+    "trappedPiece",
+    "short"
+   ]
+  },
+  {
+   "id": "ybteL~m",
+   "fen": "1r4k1/p4p1p/1r3bp1/2N5/qP2p3/P1p1P3/4QPPP/1R3RK1 b - - 3 30",
+   "moves": [
+    "a4a3",
+    "b1b3",
+    "a3b3",
+    "c5b3"
+   ],
+   "san": [
+    "Qxa3",
+    "Rb3",
+    "Qxb3",
+    "Nxb3"
+   ],
+   "finalFen": "1r4k1/p4p1p/1r3bp1/8/1P2p3/1Np1P3/4QPPP/5RK1 b - - 0 32",
+   "tags": [
+    "crushing",
+    "trappedPiece",
+    "short"
+   ]
+  },
+  {
+   "id": "sXDZi",
+   "fen": "r5k1/5Npp/8/3r4/4b3/2R2RP1/P5PP/6K1 w - - 1 28",
+   "moves": [
+    "f3e3",
+    "a8a2",
+    "f7h6",
+    "g7h6"
+   ],
+   "san": [
+    "Rfe3",
+    "Rxa2",
+    "Nh6+",
+    "gxh6"
+   ],
+   "finalFen": "6k1/7p/7p/3r4/4b3/2R1R1P1/r5PP/6K1 w - - 0 30",
+   "tags": [
+    "crushing",
+    "trappedPiece",
+    "short"
+   ]
+  },
+  {
+   "id": "sXDZi~m",
+   "fen": "6k1/p5pp/2r2rp1/4B3/3R4/8/5nPP/R5K1 b - - 1 28",
+   "moves": [
+    "f6e6",
+    "a1a7",
+    "f2h3",
+    "g2h3"
+   ],
+   "san": [
+    "Rfe6",
+    "Rxa7",
+    "Nh3+",
+    "gxh3"
+   ],
+   "finalFen": "6k1/R5pp/2r1r1p1/4B3/3R4/7P/7P/6K1 b - - 0 30",
+   "tags": [
+    "crushing",
+    "trappedPiece",
+    "short"
+   ]
+  },
+  {
+   "id": "0fuIS",
+   "fen": "6k1/pp2rpp1/2p4p/8/1Pr5/PB2PpP1/5PbP/1R2K1R1 b - - 3 28",
+   "moves": [
+    "c4c3",
+    "e1d2",
+    "e7e3",
+    "f2e3",
+    "c3b3",
+    "b1b3"
+   ],
+   "san": [
+    "Rc3",
+    "Kd2",
+    "Rexe3",
+    "fxe3",
+    "Rxb3",
+    "Rxb3"
+   ],
+   "finalFen": "6k1/pp3pp1/2p4p/8/1P6/PR2PpP1/3K2bP/6R1 b - - 0 31",
+   "tags": [
+    "crushing",
+    "trappedPiece",
+    "long"
+   ]
+  },
+  {
+   "id": "0fuIS~m",
+   "fen": "1r2k1r1/5pBp/pb2pPp1/1pR5/8/2P4P/PP2RPP1/6K1 w - - 3 28",
+   "moves": [
+    "c5c6",
+    "e8d7",
+    "e2e6",
+    "f7e6",
+    "c6b6",
+    "b8b6"
+   ],
+   "san": [
+    "Rc6",
+    "Kd7",
+    "Rexe6",
+    "fxe6",
+    "Rxb6",
+    "Rxb6"
+   ],
+   "finalFen": "6r1/3k2Bp/pr2pPp1/1p6/8/2P4P/PP3PP1/6K1 w - - 0 31",
+   "tags": [
+    "crushing",
+    "trappedPiece",
+    "long"
+   ]
+  },
+  {
+   "id": "sBEHV",
+   "fen": "r2q1r1k/pbp2pp1/3b1n1p/2p1Q3/8/2NB3P/PPP2PP1/R1B1R1K1 w - - 1 16",
+   "moves": [
+    "e5f5",
+    "g7g6",
+    "f5f4",
+    "d6f4"
+   ],
+   "san": [
+    "Qf5",
+    "g6",
+    "Qf4",
+    "Bxf4"
+   ],
+   "finalFen": "r2q1r1k/pbp2p2/5npp/2p5/5b2/2NB3P/PPP2PP1/R1B1R1K1 w - - 0 18",
+   "tags": [
+    "crushing",
+    "trappedPiece",
+    "short"
+   ]
+  },
+  {
+   "id": "sBEHV~m",
+   "fen": "r1b1r1k1/ppp2pp1/2nb3p/8/2P1q3/3B1N1P/PBP2PP1/R2Q1R1K b - - 1 16",
+   "moves": [
+    "e4f4",
+    "g2g3",
+    "f4f5",
+    "d3f5"
+   ],
+   "san": [
+    "Qf4",
+    "g3",
+    "Qf5",
+    "Bxf5"
+   ],
+   "finalFen": "r1b1r1k1/ppp2pp1/2nb3p/5B2/2P5/5NPP/PBP2P2/R2Q1R1K b - - 0 18",
+   "tags": [
+    "crushing",
+    "trappedPiece",
+    "short"
+   ]
+  },
+  {
+   "id": "RArZa",
+   "fen": "r1b2rk1/3qnpb1/p2pp1p1/1pp3B1/4P3/1PNPR2Q/1PP2PPP/R5K1 b - - 2 16",
+   "moves": [
+    "e6e5",
+    "h3d7",
+    "c8d7",
+    "g5e7"
+   ],
+   "san": [
+    "e5",
+    "Qxd7",
+    "Bxd7",
+    "Bxe7"
+   ],
+   "finalFen": "r4rk1/3bBpb1/p2p2p1/1pp1p3/4P3/1PNPR3/1PP2PPP/R5K1 b - - 0 18",
+   "tags": [
+    "crushing",
+    "trappedPiece",
+    "capturingDefender",
+    "short"
+   ]
+  },
+  {
+   "id": "RArZa~m",
+   "fen": "r5k1/1pp2ppp/1pnpr2q/4p3/1PP3b1/P2PP1P1/3QNPB1/R1B2RK1 w - - 2 16",
+   "moves": [
+    "e3e4",
+    "h6d2",
+    "c1d2",
+    "g4e2"
+   ],
+   "san": [
+    "e4",
+    "Qxd2",
+    "Bxd2",
+    "Bxe2"
+   ],
+   "finalFen": "r5k1/1pp2ppp/1pnpr3/4p3/1PP1P3/P2P2P1/3BbPB1/R4RK1 w - - 0 18",
+   "tags": [
+    "crushing",
+    "trappedPiece",
+    "capturingDefender",
+    "short"
+   ]
+  },
+  {
+   "id": "0e7Q3",
+   "fen": "5rk1/2pqnrpp/p3p1b1/N3P3/1PRPPp2/P4Q2/3B1RPP/6K1 w - - 3 30",
+   "moves": [
+    "d2f4",
+    "f7f4",
+    "f3f4",
+    "f8f4"
+   ],
+   "san": [
+    "Bxf4",
+    "Rxf4",
+    "Qxf4",
+    "Rxf4"
+   ],
+   "finalFen": "6k1/2pqn1pp/p3p1b1/N3P3/1PRPPr2/P7/5RPP/6K1 w - - 0 32",
+   "tags": [
+    "crushing",
+    "short"
+   ]
+  },
+  {
+   "id": "0e7Q3~m",
+   "fen": "6k1/3b1rpp/p4q2/1prppP2/n3p3/P3P1B1/2PQNRPP/5RK1 b - - 3 30",
+   "moves": [
+    "d7f5",
+    "f2f5",
+    "f6f5",
+    "f1f5"
+   ],
+   "san": [
+    "Bxf5",
+    "Rxf5",
+    "Qxf5",
+    "Rxf5"
+   ],
+   "finalFen": "6k1/5rpp/p7/1prppR2/n3p3/P3P1B1/2PQN1PP/6K1 b - - 0 32",
+   "tags": [
+    "crushing",
+    "short"
+   ]
+  },
+  {
+   "id": "0ZSP0",
+   "fen": "5rk1/3R4/p1p3pp/1p2b3/2P1n2q/4Q2P/PP3PP1/4R1K1 w - - 4 27",
+   "moves": [
+    "e3e4",
+    "h4f2",
+    "g1h1",
+    "f2f1",
+    "e1f1",
+    "f8f1"
+   ],
+   "san": [
+    "Qxe4",
+    "Qxf2+",
+    "Kh1",
+    "Qf1+",
+    "Rxf1",
+    "Rxf1#"
+   ],
+   "finalFen": "6k1/3R4/p1p3pp/1p2b3/2P1Q3/7P/PP4P1/5r1K w - - 0 30",
+   "tags": [
+    "mateIn3",
+    "mate",
+    "sacrifice",
+    "long"
+   ]
+  },
+  {
+   "id": "0ZSP0~m",
+   "fen": "4r1k1/pp3pp1/4q2p/2p1N2Q/1P2B3/P1P3PP/3r4/5RK1 b - - 4 27",
+   "moves": [
+    "e6e5",
+    "h5f7",
+    "g8h8",
+    "f7f8",
+    "e8f8",
+    "f1f8"
+   ],
+   "san": [
+    "Qxe5",
+    "Qxf7+",
+    "Kh8",
+    "Qf8+",
+    "Rxf8",
+    "Rxf8#"
+   ],
+   "finalFen": "5R1k/pp4p1/7p/2p1q3/1P2B3/P1P3PP/3r4/6K1 b - - 0 30",
+   "tags": [
+    "mateIn3",
+    "mate",
+    "sacrifice",
+    "long"
+   ]
+  },
+  {
+   "id": "01Y7w",
+   "fen": "r2q1rk1/pppb1pbp/2n1pnp1/1BPpB3/3P4/4PN2/PP3PPP/RN1QK2R w KQ - 3 9",
+   "moves": [
+    "e1g1",
+    "c6e5",
+    "d4e5",
+    "d7b5"
+   ],
+   "san": [
+    "O-O",
+    "Nxe5",
+    "dxe5",
+    "Bxb5"
+   ],
+   "finalFen": "r2q1rk1/ppp2pbp/4pnp1/1bPpP3/8/4PN2/PP3PPP/RN1Q1RK1 w - - 0 11",
+   "tags": [
+    "crushing",
+    "discoveredAttack",
+    "short"
+   ]
+  },
+  {
+   "id": "01Y7w~m",
+   "fen": "rn1qk2r/pp3ppp/4pn2/3p4/1bpPb3/2N1PNP1/PPPB1PBP/R2Q1RK1 b kq - 3 9",
+   "moves": [
+    "e8g8",
+    "c3e4",
+    "d5e4",
+    "d2b4"
+   ],
+   "san": [
+    "O-O",
+    "Nxe4",
+    "dxe4",
+    "Bxb4"
+   ],
+   "finalFen": "rn1q1rk1/pp3ppp/4pn2/8/1BpPp3/4PNP1/PPP2PBP/R2Q1RK1 b - - 0 11",
+   "tags": [
+    "crushing",
+    "discoveredAttack",
+    "short"
+   ]
+  },
+  {
+   "id": "07jQK",
+   "fen": "r4rk1/p1p1qppp/3b4/4n3/Q7/2NP4/PP3PPP/R1B2RK1 w - - 0 16",
+   "moves": [
+    "f1e1",
+    "e5f3",
+    "g2f3",
+    "e7e1"
+   ],
+   "san": [
+    "Re1",
+    "Nf3+",
+    "gxf3",
+    "Qxe1+"
+   ],
+   "finalFen": "r4rk1/p1p2ppp/3b4/8/Q7/2NP1P2/PP3P1P/R1B1q1K1 w - - 0 18",
+   "tags": [
+    "crushing",
+    "discoveredAttack",
+    "kingsideAttack",
+    "short"
+   ]
+  },
+  {
+   "id": "07jQK~m",
+   "fen": "r1b2rk1/pp3ppp/2np4/q7/4N3/3B4/P1P1QPPP/R4RK1 b - - 0 16",
+   "moves": [
+    "f8e8",
+    "e4f6",
+    "g7f6",
+    "e2e8"
+   ],
+   "san": [
+    "Re8",
+    "Nf6+",
+    "gxf6",
+    "Qxe8+"
+   ],
+   "finalFen": "r1b1Q1k1/pp3p1p/2np1p2/q7/8/3B4/P1P2PPP/R4RK1 b - - 0 18",
+   "tags": [
+    "crushing",
+    "discoveredAttack",
+    "kingsideAttack",
+    "short"
+   ]
+  },
+  {
+   "id": "0VlKP",
+   "fen": "5r2/6k1/8/p1p1p1p1/Pp1p2P1/1P1PnN1P/2P1KR2/8 w - - 3 38",
+   "moves": [
+    "f3e5",
+    "f8e8",
+    "e5c6",
+    "e3g4",
+    "e2f1",
+    "g4f2"
+   ],
+   "san": [
+    "Nxe5",
+    "Re8",
+    "Nc6",
+    "Nxg4+",
+    "Kf1",
+    "Nxf2"
+   ],
+   "finalFen": "4r3/6k1/2N5/p1p3p1/Pp1p4/1P1P3P/2P2n2/5K2 w - - 0 41",
+   "tags": [
+    "crushing",
+    "discoveredAttack",
+    "long"
+   ]
+  },
+  {
+   "id": "0VlKP~m",
+   "fen": "8/2p1kr2/1p1pNn1p/pP1P2p1/P1P1P1P1/8/6K1/5R2 b - - 3 38",
+   "moves": [
+    "f6e4",
+    "f1e1",
+    "e4c3",
+    "e6g5",
+    "e7f8",
+    "g5f7"
+   ],
+   "san": [
+    "Nxe4",
+    "Re1",
+    "Nc3",
+    "Nxg5+",
+    "Kf8",
+    "Nxf7"
+   ],
+   "finalFen": "5k2/2p2N2/1p1p3p/pP1P4/P1P3P1/2n5/6K1/4R3 b - - 0 41",
+   "tags": [
+    "crushing",
+    "discoveredAttack",
+    "long"
+   ]
+  },
+  {
+   "id": "m3h3k",
+   "fen": "2r3k1/1r2pp1p/bqNp2p1/3P4/1p2P3/4bN2/1P4PP/2RQR2K w - - 0 24",
+   "moves": [
+    "c6e7",
+    "b7e7",
+    "c1c8",
+    "a6c8"
+   ],
+   "san": [
+    "Nxe7+",
+    "Rxe7",
+    "Rxc8+",
+    "Bxc8"
+   ],
+   "finalFen": "2b3k1/4rp1p/1q1p2p1/3P4/1p2P3/4bN2/1P4PP/3QR2K w - - 0 26",
+   "tags": [
+    "crushing",
+    "hangingPiece",
+    "short"
+   ]
+  },
+  {
+   "id": "m3h3k~m",
+   "fen": "2rqr2k/1p4pp/4Bn2/1P2p3/3p4/BQnP2P1/1R2PP1P/2R3K1 b - - 0 24",
+   "moves": [
+    "c3e2",
+    "b2e2",
+    "c8c1",
+    "a3c1"
+   ],
+   "san": [
+    "Nxe2+",
+    "Rxe2",
+    "Rxc1+",
+    "Bxc1"
+   ],
+   "finalFen": "3qr2k/1p4pp/4Bn2/1P2p3/3p4/1Q1P2P1/4RP1P/2B3K1 b - - 0 26",
+   "tags": [
+    "crushing",
+    "hangingPiece",
+    "short"
+   ]
+  },
+  {
+   "id": "PsryZ",
+   "fen": "4r2k/6pp/1R6/1pq5/8/P4QPP/1P3P1K/8 w - - 3 41",
+   "moves": [
+    "f3c6",
+    "c5f2",
+    "c6g2",
+    "f2b6"
+   ],
+   "san": [
+    "Qc6",
+    "Qxf2+",
+    "Qg2",
+    "Qxb6"
+   ],
+   "finalFen": "4r2k/6pp/1q6/1p6/8/P5PP/1P4QK/8 w - - 0 43",
+   "tags": [
+    "crushing",
+    "deflection",
+    "short"
+   ]
+  },
+  {
+   "id": "PsryZ~m",
+   "fen": "8/1p3p1k/p4qpp/8/1PQ5/1r6/6PP/4R2K b - - 3 41",
+   "moves": [
+    "f6c3",
+    "c4f7",
+    "c3g7",
+    "f7b3"
+   ],
+   "san": [
+    "Qc3",
+    "Qxf7+",
+    "Qg7",
+    "Qxb3"
+   ],
+   "finalFen": "8/1p4qk/p5pp/8/1P6/1Q6/6PP/4R2K b - - 0 43",
+   "tags": [
+    "crushing",
+    "deflection",
+    "short"
+   ]
+  },
+  {
+   "id": "25Qpt",
+   "fen": "r1bqkbnr/pp3p1p/6p1/2pBp3/4P3/2P1B3/PP3PPP/RN1QK2R b KQkq - 0 9",
+   "moves": [
+    "g8f6",
+    "d5f7",
+    "e8f7",
+    "d1d8"
+   ],
+   "san": [
+    "Nf6",
+    "Bxf7+",
+    "Kxf7",
+    "Qxd8"
+   ],
+   "finalFen": "r1bQ1b1r/pp3k1p/5np1/2p1p3/4P3/2P1B3/PP3PPP/RN2K2R b KQ - 0 11",
+   "tags": [
+    "crushing",
+    "deflection",
+    "discoveredAttack",
+    "attackingF2F7",
+    "short"
+   ]
+  },
+  {
+   "id": "25Qpt~m",
+   "fen": "rn1qk2r/pp3ppp/2p1b3/4p3/2PbP3/6P1/PP3P1P/R1BQKBNR w KQkq - 0 9",
+   "moves": [
+    "g1f3",
+    "d4f2",
+    "e1f2",
+    "d8d1"
+   ],
+   "san": [
+    "Nf3",
+    "Bxf2+",
+    "Kxf2",
+    "Qxd1"
+   ],
+   "finalFen": "rn2k2r/pp3ppp/2p1b3/4p3/2P1P3/5NP1/PP3K1P/R1Bq1B1R w kq - 0 11",
+   "tags": [
+    "crushing",
+    "deflection",
+    "discoveredAttack",
+    "attackingF2F7",
+    "short"
+   ]
+  },
+  {
+   "id": "0EgUL",
+   "fen": "rnb1k2r/pppp2p1/4p2p/5p2/1q1Pn2P/2NQPN2/PPP2PP1/R3KB1R w KQkq - 1 9",
+   "moves": [
+    "a2a3",
+    "b4b2",
+    "a1b1",
+    "b2c3",
+    "d3c3",
+    "e4c3"
+   ],
+   "san": [
+    "a3",
+    "Qxb2",
+    "Rb1",
+    "Qxc3+",
+    "Qxc3",
+    "Nxc3"
+   ],
+   "finalFen": "rnb1k2r/pppp2p1/4p2p/5p2/3P3P/P1n1PN2/2P2PP1/1R2KB1R w Kkq - 0 12",
+   "tags": [
+    "crushing",
+    "long"
+   ]
+  },
+  {
+   "id": "0EgUL~m",
+   "fen": "r3kb1r/ppp2pp1/2nqpn2/1Q1pN2p/5P2/4P2P/PPPP2P1/RNB1K2R b KQkq - 1 9",
+   "moves": [
+    "a7a6",
+    "b5b7",
+    "a8b8",
+    "b7c6",
+    "d6c6",
+    "e5c6"
+   ],
+   "san": [
+    "a6",
+    "Qxb7",
+    "Rb8",
+    "Qxc6+",
+    "Qxc6",
+    "Nxc6"
+   ],
+   "finalFen": "1r2kb1r/2p2pp1/p1N1pn2/3p3p/5P2/4P2P/PPPP2P1/RNB1K2R b KQk - 0 12",
+   "tags": [
+    "crushing",
+    "long"
+   ]
+  },
+  {
+   "id": "08vBP",
+   "fen": "8/1R4p1/p5rp/4bN2/5kP1/2P4K/PP6/8 b - - 0 40",
+   "moves": [
+    "g6g4",
+    "b7b4",
+    "f4f5",
+    "b4g4"
+   ],
+   "san": [
+    "Rxg4",
+    "Rb4+",
+    "Kxf5",
+    "Rxg4"
+   ],
+   "finalFen": "8/6p1/p6p/4bk2/6R1/2P4K/PP6/8 b - - 0 42",
+   "tags": [
+    "crushing",
+    "short"
+   ]
+  },
+  {
+   "id": "08vBP~m",
+   "fen": "8/pp6/2p4k/5Kp1/4Bn2/P5RP/1r4P1/8 w - - 0 40",
+   "moves": [
+    "g3g5",
+    "b2b5",
+    "f5f4",
+    "b5g5"
+   ],
+   "san": [
+    "Rxg5",
+    "Rb5+",
+    "Kxf4",
+    "Rxg5"
+   ],
+   "finalFen": "8/pp6/2p4k/6r1/4BK2/P6P/6P1/8 w - - 0 42",
+   "tags": [
+    "crushing",
+    "short"
+   ]
+  },
+  {
+   "id": "3J2Nl",
+   "fen": "r2q2k1/pp4bp/3pnppn/3N4/4Pp1B/7P/PPPQ2P1/R4RK1 w - - 0 19",
+   "moves": [
+    "d5f4",
+    "e6f4",
+    "f1f4",
+    "g6g5",
+    "d2d5",
+    "g8h8",
+    "f4f2",
+    "g5h4"
+   ],
+   "san": [
+    "Nxf4",
+    "Nxf4",
+    "Rxf4",
+    "g5",
+    "Qd5+",
+    "Kh8",
+    "Rf2",
+    "gxh4"
+   ],
+   "finalFen": "r2q3k/pp4bp/3p1p1n/3Q4/4P2p/7P/PPP2RP1/R5K1 w - - 0 23",
+   "tags": [
+    "crushing",
+    "fork",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "3J2Nl~m",
+   "fen": "r4rk1/pppq2p1/7p/4pP1b/3n4/3PNPPN/PP4BP/R2Q2K1 b - - 0 19",
+   "moves": [
+    "d4f5",
+    "e3f5",
+    "f8f5",
+    "g3g4",
+    "d7d4",
+    "g1h1",
+    "f5f7",
+    "g4h5"
+   ],
+   "san": [
+    "Nxf5",
+    "Nxf5",
+    "Rxf5",
+    "g4",
+    "Qd4+",
+    "Kh1",
+    "Rf7",
+    "gxh5"
+   ],
+   "finalFen": "r5k1/ppp2rp1/7p/4p2P/3q4/3P1P1N/PP4BP/R2Q3K b - - 0 23",
+   "tags": [
+    "crushing",
+    "fork",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "3051j",
+   "fen": "r2k2r1/1b2nQb1/1p2p2p/p3Pp2/2P4q/P6P/NP2R1PN/2R4K b - - 0 26",
+   "moves": [
+    "h4d4",
+    "a2c3",
+    "g8f8",
+    "f7g7",
+    "f8g8",
+    "g7h6"
+   ],
+   "san": [
+    "Qd4",
+    "Nc3",
+    "Rf8",
+    "Qxg7",
+    "Rg8",
+    "Qxh6"
+   ],
+   "finalFen": "r2k2r1/1b2n3/1p2p2Q/p3Pp2/2Pq4/P1N4P/1P2R1PN/2R4K b - - 0 29",
+   "tags": [
+    "crushing",
+    "quietMove",
+    "long"
+   ]
+  },
+  {
+   "id": "3051j~m",
+   "fen": "2r4k/np2r1pn/p6p/2p4Q/P3pP2/1P2P2P/1B2NqB1/R2K2R1 w - - 0 26",
+   "moves": [
+    "h5d5",
+    "a7c6",
+    "g1f1",
+    "f2g2",
+    "f1g1",
+    "g2h3"
+   ],
+   "san": [
+    "Qd5",
+    "Nc6",
+    "Rf1",
+    "Qxg2",
+    "Rg1",
+    "Qxh3"
+   ],
+   "finalFen": "2r4k/1p2r1pn/p1n4p/2pQ4/P3pP2/1P2P2q/1B2N3/R2K2R1 w - - 0 29",
+   "tags": [
+    "crushing",
+    "quietMove",
+    "long"
+   ]
+  },
+  {
+   "id": "7ycL5",
+   "fen": "r1bqkb1r/4pp1p/p1pp1np1/4P3/P1B5/2N5/1PP2PPP/R1BQK2R b KQkq - 0 9",
+   "moves": [
+    "d6e5",
+    "c4f7",
+    "e8f7",
+    "d1d8"
+   ],
+   "san": [
+    "dxe5",
+    "Bxf7+",
+    "Kxf7",
+    "Qxd8"
+   ],
+   "finalFen": "r1bQ1b1r/4pk1p/p1p2np1/4p3/P7/2N5/1PP2PPP/R1B1K2R b KQ - 0 11",
+   "tags": [
+    "crushing",
+    "deflection",
+    "attackingF2F7",
+    "short"
+   ]
+  },
+  {
+   "id": "7ycL5~m",
+   "fen": "r1bqk2r/1pp2ppp/2n5/p1b5/4p3/P1PP1NP1/4PP1P/R1BQKB1R w KQkq - 0 9",
+   "moves": [
+    "d3e4",
+    "c5f2",
+    "e1f2",
+    "d8d1"
+   ],
+   "san": [
+    "dxe4",
+    "Bxf2+",
+    "Kxf2",
+    "Qxd1"
+   ],
+   "finalFen": "r1b1k2r/1pp2ppp/2n5/p7/4P3/P1P2NP1/4PK1P/R1Bq1B1R w kq - 0 11",
+   "tags": [
+    "crushing",
+    "deflection",
+    "attackingF2F7",
+    "short"
+   ]
+  },
+  {
+   "id": "oGLtH",
+   "fen": "8/8/PR4K1/8/5k1P/r7/4p3/8 w - - 0 52",
+   "moves": [
+    "b6e6",
+    "a3a6",
+    "e6a6",
+    "e2e1q"
+   ],
+   "san": [
+    "Re6",
+    "Rxa6",
+    "Rxa6",
+    "e1=Q"
+   ],
+   "finalFen": "8/8/R5K1/8/5k1P/8/8/4q3 w - - 0 54",
+   "tags": [
+    "crushing",
+    "deflection",
+    "advancedPawn",
+    "pin",
+    "promotion",
+    "rookEndgame",
+    "short"
+   ]
+  },
+  {
+   "id": "oGLtH~m",
+   "fen": "8/4P3/R7/5K1p/8/pr4k1/8/8 b - - 0 52",
+   "moves": [
+    "b3e3",
+    "a6a3",
+    "e3a3",
+    "e7e8q"
+   ],
+   "san": [
+    "Re3",
+    "Rxa3",
+    "Rxa3",
+    "e8=Q"
+   ],
+   "finalFen": "4Q3/8/8/5K1p/8/r5k1/8/8 b - - 0 54",
+   "tags": [
+    "crushing",
+    "deflection",
+    "advancedPawn",
+    "pin",
+    "promotion",
+    "rookEndgame",
+    "short"
+   ]
+  },
+  {
+   "id": "bZQyl",
+   "fen": "8/R4pk1/6p1/P6p/3n3P/5PK1/r4NP1/8 w - - 3 43",
+   "moves": [
+    "a5a6",
+    "d4f5",
+    "g3h2",
+    "a2f2"
+   ],
+   "san": [
+    "a6",
+    "Nf5+",
+    "Kh2",
+    "Rxf2"
+   ],
+   "finalFen": "8/R4pk1/P5p1/5n1p/7P/5P2/5rPK/8 w - - 0 45",
+   "tags": [
+    "crushing",
+    "deflection",
+    "short"
+   ]
+  },
+  {
+   "id": "bZQyl~m",
+   "fen": "8/R4np1/5pk1/3N3p/p6P/6P1/r4PK1/8 b - - 3 43",
+   "moves": [
+    "a4a3",
+    "d5f4",
+    "g6h7",
+    "a7f7"
+   ],
+   "san": [
+    "a3",
+    "Nf4+",
+    "Kh7",
+    "Rxf7"
+   ],
+   "finalFen": "8/5Rpk/5p2/7p/5N1P/p5P1/r4PK1/8 b - - 0 45",
+   "tags": [
+    "crushing",
+    "deflection",
+    "short"
+   ]
+  },
+  {
+   "id": "29HGS",
+   "fen": "3r4/6p1/5r1p/7k/3N1P2/3K2P1/3R4/3R4 w - - 1 50",
+   "moves": [
+    "d2e2",
+    "d8d4",
+    "d3d4",
+    "f6d6",
+    "d4e5",
+    "d6d1"
+   ],
+   "san": [
+    "Re2",
+    "Rxd4+",
+    "Kxd4",
+    "Rd6+",
+    "Ke5",
+    "Rxd1"
+   ],
+   "finalFen": "8/6p1/7p/4K2k/5P2/6P1/4R3/3r4 w - - 0 53",
+   "tags": [
+    "crushing",
+    "attraction",
+    "sacrifice",
+    "exposedKing",
+    "skewer",
+    "long"
+   ]
+  },
+  {
+   "id": "29HGS~m",
+   "fen": "3r4/3r4/3k2p1/3n1p2/7K/5R1P/6P1/3R4 b - - 1 50",
+   "moves": [
+    "d7e7",
+    "d1d5",
+    "d6d5",
+    "f3d3",
+    "d5e4",
+    "d3d8"
+   ],
+   "san": [
+    "Re7",
+    "Rxd5+",
+    "Kxd5",
+    "Rd3+",
+    "Ke4",
+    "Rxd8"
+   ],
+   "finalFen": "3R4/4r3/6p1/5p2/4k2K/7P/6P1/8 b - - 0 53",
+   "tags": [
+    "crushing",
+    "attraction",
+    "sacrifice",
+    "exposedKing",
+    "skewer",
+    "long"
+   ]
+  },
+  {
+   "id": "aUuGJ",
+   "fen": "5R2/p2rkpKp/1p2p1p1/4P1P1/8/8/P7/8 b - - 9 47",
+   "moves": [
+    "a7a5",
+    "f8f7",
+    "e7e8",
+    "f7d7",
+    "e8d7",
+    "g7h7",
+    "b6b5",
+    "h7g6"
+   ],
+   "san": [
+    "a5",
+    "Rxf7+",
+    "Ke8",
+    "Rxd7",
+    "Kxd7",
+    "Kxh7",
+    "b5",
+    "Kxg6"
+   ],
+   "finalFen": "8/3k4/4p1K1/pp2P1P1/8/8/P7/8 b - - 0 51",
+   "tags": [
+    "crushing",
+    "rookEndgame",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "aUuGJ~m",
+   "fen": "8/p7/8/8/4p1p1/1P2P1P1/P2RKPkP/5r2 w - - 9 47",
+   "moves": [
+    "a2a4",
+    "f1f2",
+    "e2e1",
+    "f2d2",
+    "e1d2",
+    "g2h2",
+    "b3b4",
+    "h2g3"
+   ],
+   "san": [
+    "a4",
+    "Rxf2+",
+    "Ke1",
+    "Rxd2",
+    "Kxd2",
+    "Kxh2",
+    "b4",
+    "Kxg3"
+   ],
+   "finalFen": "8/p7/8/8/PP2p1p1/4P1k1/3K4/8 w - - 0 51",
+   "tags": [
+    "crushing",
+    "rookEndgame",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "tipFF",
+   "fen": "1rr5/3k4/3bpp2/q5p1/PpRP3p/1P3N1P/1K1Q1PP1/7R w - - 2 25",
+   "moves": [
+    "h1c1",
+    "d6f4",
+    "d2d3",
+    "f4c1"
+   ],
+   "san": [
+    "Rhc1",
+    "Bf4",
+    "Qd3",
+    "Bxc1+"
+   ],
+   "finalFen": "1rr5/3k4/4pp2/q5p1/PpRP3p/1P1Q1N1P/1K3PP1/2b5 w - - 0 27",
+   "tags": [
+    "crushing",
+    "skewer",
+    "short"
+   ]
+  },
+  {
+   "id": "tipFF~m",
+   "fen": "7r/1k1q1pp1/1p3n1p/pPrp3P/Q5P1/3BPP2/3K4/1RR5 b - - 2 25",
+   "moves": [
+    "h8c8",
+    "d3f5",
+    "d7d6",
+    "f5c8"
+   ],
+   "san": [
+    "Rhc8",
+    "Bf5",
+    "Qd6",
+    "Bxc8+"
+   ],
+   "finalFen": "2B5/1k3pp1/1p1q1n1p/pPrp3P/Q5P1/4PP2/3K4/1RR5 b - - 0 27",
+   "tags": [
+    "crushing",
+    "skewer",
+    "short"
+   ]
+  },
+  {
+   "id": "DcZWN",
+   "fen": "rn3rk1/p2p3p/1pb1p1pn/4Q3/P1B5/qNP2PP1/3N3P/4RRK1 b - - 2 21",
+   "moves": [
+    "c6a4",
+    "e1a1",
+    "a3e7",
+    "a1a4"
+   ],
+   "san": [
+    "Bxa4",
+    "Ra1",
+    "Qe7",
+    "Rxa4"
+   ],
+   "finalFen": "rn3rk1/p2pq2p/1p2p1pn/4Q3/R1B5/1NP2PP1/3N3P/5RK1 b - - 0 23",
+   "tags": [
+    "crushing",
+    "skewer",
+    "short"
+   ]
+  },
+  {
+   "id": "DcZWN~m",
+   "fen": "4rrk1/3n3p/Qnp2pp1/p1b5/4q3/1PB1P1PN/P2P3P/RN3RK1 w - - 2 21",
+   "moves": [
+    "c3a5",
+    "e8a8",
+    "a6e2",
+    "a8a5"
+   ],
+   "san": [
+    "Bxa5",
+    "Ra8",
+    "Qe2",
+    "Rxa5"
+   ],
+   "finalFen": "5rk1/3n3p/1np2pp1/r1b5/4q3/1P2P1PN/P2PQ2P/RN3RK1 w - - 0 23",
+   "tags": [
+    "crushing",
+    "skewer",
+    "short"
+   ]
+  },
+  {
+   "id": "GeNY1",
+   "fen": "3k4/R7/8/1BK3p1/P1P2bPp/6r1/8/8 w - - 3 67",
+   "moves": [
+    "a4a5",
+    "f4e3",
+    "c5c6",
+    "e3a7"
+   ],
+   "san": [
+    "a5",
+    "Be3+",
+    "Kc6",
+    "Bxa7"
+   ],
+   "finalFen": "3k4/b7/2K5/PB4p1/2P3Pp/6r1/8/8 w - - 0 69",
+   "tags": [
+    "crushing",
+    "skewer",
+    "short"
+   ]
+  },
+  {
+   "id": "GeNY1~m",
+   "fen": "8/8/6R1/p1p2BpP/1bk3P1/8/r7/3K4 b - - 3 67",
+   "moves": [
+    "a5a4",
+    "f5e6",
+    "c4c3",
+    "e6a2"
+   ],
+   "san": [
+    "a4",
+    "Be6+",
+    "Kc3",
+    "Bxa2"
+   ],
+   "finalFen": "8/8/6R1/2p3pP/pb4P1/2k5/B7/3K4 b - - 0 69",
+   "tags": [
+    "crushing",
+    "skewer",
+    "short"
+   ]
+  },
+  {
+   "id": "frYL7",
+   "fen": "7r/3q4/5k1p/8/4pp2/2Q5/P1P3PP/6K1 b - - 1 35",
+   "moves": [
+    "f6f5",
+    "c3h3",
+    "f5f6",
+    "h3d7"
+   ],
+   "san": [
+    "Kf5",
+    "Qh3+",
+    "Kf6",
+    "Qxd7"
+   ],
+   "finalFen": "7r/3Q4/5k1p/8/4pp2/8/P1P3PP/6K1 b - - 0 37",
+   "tags": [
+    "crushing",
+    "skewer",
+    "short"
+   ]
+  },
+  {
+   "id": "frYL7~m",
+   "fen": "6k1/p1p3pp/2q5/4PP2/8/5K1P/3Q4/7R w - - 1 35",
+   "moves": [
+    "f3f4",
+    "c6h6",
+    "f4f3",
+    "h6d2"
+   ],
+   "san": [
+    "Kf4",
+    "Qh6+",
+    "Kf3",
+    "Qxd2"
+   ],
+   "finalFen": "6k1/p1p3pp/8/4PP2/8/5K1P/3q4/7R w - - 0 37",
+   "tags": [
+    "crushing",
+    "skewer",
+    "short"
+   ]
+  },
+  {
+   "id": "2t6Xz",
+   "fen": "6k1/1b1q1pbp/4pnp1/2Pp4/rp1P1P2/3BPRNP/4Q1P1/4B1K1 b - - 1 26",
+   "moves": [
+    "f6e4",
+    "d3b5",
+    "b7c6",
+    "b5a4"
+   ],
+   "san": [
+    "Ne4",
+    "Bb5",
+    "Bc6",
+    "Bxa4"
+   ],
+   "finalFen": "6k1/3q1pbp/2b1p1p1/2Pp4/Bp1PnP2/4PRNP/4Q1P1/4B1K1 b - - 0 28",
+   "tags": [
+    "crushing",
+    "fork",
+    "short"
+   ]
+  },
+  {
+   "id": "2t6Xz~m",
+   "fen": "4b1k1/4q1p1/3bprnp/RP1p1p2/2pP4/4PNP1/1B1Q1PBP/6K1 w - - 1 26",
+   "moves": [
+    "f3e5",
+    "d6b4",
+    "b2c3",
+    "b4a5"
+   ],
+   "san": [
+    "Ne5",
+    "Bb4",
+    "Bc3",
+    "Bxa5"
+   ],
+   "finalFen": "4b1k1/4q1p1/4prnp/bP1pNp2/2pP4/2B1P1P1/3Q1PBP/6K1 w - - 0 28",
+   "tags": [
+    "crushing",
+    "fork",
+    "short"
+   ]
+  },
+  {
+   "id": "QssMO",
+   "fen": "r5k1/ppp2r2/3p3p/3Pp3/1P2N1bb/R5N1/1P3P1K/6R1 b - - 5 25",
+   "moves": [
+    "g4f3",
+    "g3f5",
+    "g8h7",
+    "a3f3"
+   ],
+   "san": [
+    "Bf3",
+    "Nf5+",
+    "Kh7",
+    "Rxf3"
+   ],
+   "finalFen": "r7/ppp2r1k/3p3p/3PpN2/1P2N2b/5R2/1P3P1K/6R1 b - - 0 27",
+   "tags": [
+    "crushing",
+    "discoveredAttack",
+    "interference",
+    "short"
+   ]
+  },
+  {
+   "id": "QssMO~m",
+   "fen": "6r1/1p3p1k/r5n1/1p2n1BB/3pP3/3P3P/PPP2R2/R5K1 w - - 5 25",
+   "moves": [
+    "g5f6",
+    "g6f4",
+    "g1h2",
+    "a6f6"
+   ],
+   "san": [
+    "Bf6",
+    "Nf4+",
+    "Kh2",
+    "Rxf6"
+   ],
+   "finalFen": "6r1/1p3p1k/5r2/1p2n2B/3pPn2/3P3P/PPP2R1K/R7 w - - 0 27",
+   "tags": [
+    "crushing",
+    "discoveredAttack",
+    "interference",
+    "short"
+   ]
+  },
+  {
+   "id": "MB3gB",
+   "fen": "r4rk1/ppq2ppp/2nb1n2/1Bpp2N1/6b1/P1N1P1P1/1PQP1P1P/R1B1R1K1 b - - 6 12",
+   "moves": [
+    "h7h6",
+    "c3d5",
+    "h6g5",
+    "d5c7"
+   ],
+   "san": [
+    "h6",
+    "Nxd5",
+    "hxg5",
+    "Nxc7"
+   ],
+   "finalFen": "r4rk1/ppN2pp1/2nb1n2/1Bp3p1/6b1/P3P1P1/1PQP1P1P/R1B1R1K1 b - - 0 14",
+   "tags": [
+    "crushing",
+    "short"
+   ]
+  },
+  {
+   "id": "MB3gB~m",
+   "fen": "r1b1r1k1/1pqp1p1p/p1n1p1p1/6B1/1bPP2n1/2NB1N2/PPQ2PPP/R4RK1 w - - 6 12",
+   "moves": [
+    "h2h3",
+    "c6d4",
+    "h3g4",
+    "d4c2"
+   ],
+   "san": [
+    "h3",
+    "Nxd4",
+    "hxg4",
+    "Nxc2"
+   ],
+   "finalFen": "r1b1r1k1/1pqp1p1p/p3p1p1/6B1/1bP3P1/2NB1N2/PPn2PP1/R4RK1 w - - 0 14",
+   "tags": [
+    "crushing",
+    "short"
+   ]
+  },
+  {
+   "id": "iq12Z",
+   "fen": "1R6/1P2r1pk/7p/6pr/3Pp3/1KP1R3/8/8 b - - 0 55",
+   "moves": [
+    "g5g4",
+    "b8h8",
+    "h7h8",
+    "b7b8q"
+   ],
+   "san": [
+    "g4",
+    "Rh8+",
+    "Kxh8",
+    "b8=Q+"
+   ],
+   "finalFen": "1Q5k/4r1p1/7p/7r/3Pp1p1/1KP1R3/8/8 b - - 0 57",
+   "tags": [
+    "crushing",
+    "attraction",
+    "advancedPawn",
+    "promotion",
+    "rookEndgame",
+    "short"
+   ]
+  },
+  {
+   "id": "iq12Z~m",
+   "fen": "8/8/1kp1r3/3pP3/6PR/7P/1p2R1PK/1r6 w - - 0 55",
+   "moves": [
+    "g4g5",
+    "b1h1",
+    "h2h1",
+    "b2b1q"
+   ],
+   "san": [
+    "g5",
+    "Rh1+",
+    "Kxh1",
+    "b1=Q+"
+   ],
+   "finalFen": "8/8/1kp1r3/3pP1P1/7R/7P/4R1P1/1q5K w - - 0 57",
+   "tags": [
+    "crushing",
+    "attraction",
+    "advancedPawn",
+    "promotion",
+    "rookEndgame",
+    "short"
+   ]
+  },
+  {
+   "id": "fo0LG",
+   "fen": "5R2/8/p1p4p/1p1p2k1/6r1/1P2P1r1/P1PKR3/8 b - - 3 33",
+   "moves": [
+    "g3g2",
+    "f8g8",
+    "g5f6",
+    "e2g2",
+    "g4g2",
+    "g8g2"
+   ],
+   "san": [
+    "Rg2",
+    "Rg8+",
+    "Kf6",
+    "Rxg2",
+    "Rxg2+",
+    "Rxg2"
+   ],
+   "finalFen": "8/8/p1p2k1p/1p1p4/8/1P2P3/P1PK2R1/8 b - - 0 36",
+   "tags": [
+    "crushing",
+    "xRayAttack",
+    "rookEndgame",
+    "long"
+   ]
+  },
+  {
+   "id": "fo0LG~m",
+   "fen": "8/p1pkr3/1p2p1R1/6R1/1P1P2K1/P1P4P/8/5r2 w - - 3 33",
+   "moves": [
+    "g6g7",
+    "f1g1",
+    "g4f3",
+    "e7g7",
+    "g5g7",
+    "g1g7"
+   ],
+   "san": [
+    "Rg7",
+    "Rg1+",
+    "Kf3",
+    "Rxg7",
+    "Rxg7+",
+    "Rxg7"
+   ],
+   "finalFen": "8/p1pk2r1/1p2p3/8/1P1P4/P1P2K1P/8/8 w - - 0 36",
+   "tags": [
+    "crushing",
+    "xRayAttack",
+    "rookEndgame",
+    "long"
+   ]
+  },
+  {
+   "id": "SxOf2",
+   "fen": "7r/3k4/1P3p2/1K1Pp1p1/2N1P1P1/8/8/8 b - - 2 49",
+   "moves": [
+    "h8h4",
+    "b6b7",
+    "h4h1",
+    "b7b8n"
+   ],
+   "san": [
+    "Rh4",
+    "b7",
+    "Rh1",
+    "b8=N+"
+   ],
+   "finalFen": "1N6/3k4/5p2/1K1Pp1p1/2N1P1P1/8/8/7r b - - 0 51",
+   "tags": [
+    "crushing",
+    "advancedPawn",
+    "promotion",
+    "underPromotion",
+    "short"
+   ]
+  },
+  {
+   "id": "SxOf2~m",
+   "fen": "8/8/8/2n1p1p1/1k1pP1P1/1p3P2/3K4/7R w - - 2 49",
+   "moves": [
+    "h1h5",
+    "b3b2",
+    "h5h8",
+    "b2b1n"
+   ],
+   "san": [
+    "Rh5",
+    "b2",
+    "Rh8",
+    "b1=N+"
+   ],
+   "finalFen": "7R/8/8/2n1p1p1/1k1pP1P1/5P2/3K4/1n6 w - - 0 51",
+   "tags": [
+    "crushing",
+    "advancedPawn",
+    "promotion",
+    "underPromotion",
+    "short"
+   ]
+  },
+  {
+   "id": "P2D4h",
+   "fen": "2k5/p7/bpq1p3/8/2PP2P1/1K2P1p1/4Q1P1/8 b - - 4 36",
+   "moves": [
+    "a6c4",
+    "e2c4",
+    "c6c4",
+    "b3c4"
+   ],
+   "san": [
+    "Bxc4+",
+    "Qxc4",
+    "Qxc4+",
+    "Kxc4"
+   ],
+   "finalFen": "2k5/p7/1p2p3/8/2KP2P1/4P1p1/6P1/8 b - - 0 38",
+   "tags": [
+    "crushing",
+    "pin",
+    "short"
+   ]
+  },
+  {
+   "id": "P2D4h~m",
+   "fen": "8/4q1p1/1k2p1P1/2pp2p1/8/BPQ1P3/P7/2K5 w - - 4 36",
+   "moves": [
+    "a3c5",
+    "e7c5",
+    "c3c5",
+    "b6c5"
+   ],
+   "san": [
+    "Bxc5+",
+    "Qxc5",
+    "Qxc5+",
+    "Kxc5"
+   ],
+   "finalFen": "8/6p1/4p1P1/2kp2p1/8/1P2P3/P7/2K5 w - - 0 38",
+   "tags": [
+    "crushing",
+    "pin",
+    "short"
+   ]
+  },
+  {
+   "id": "aJPsJ",
+   "fen": "r2q1r1k/pp3pp1/2p2n1p/3PB2b/3P4/1B5P/P1PQ1PP1/R3R1K1 b - - 0 18",
+   "moves": [
+    "f6d5",
+    "d2h6",
+    "h8g8",
+    "h6g7"
+   ],
+   "san": [
+    "Nxd5",
+    "Qxh6+",
+    "Kg8",
+    "Qxg7#"
+   ],
+   "finalFen": "r2q1rk1/pp3pQ1/2p5/3nB2b/3P4/1B5P/P1P2PP1/R3R1K1 b - - 0 20",
+   "tags": [
+    "mateIn2",
+    "mate",
+    "pin",
+    "kingsideAttack",
+    "short"
+   ]
+  },
+  {
+   "id": "aJPsJ~m",
+   "fen": "r3r1k1/p1pq1pp1/1b5p/3p4/3pb2B/2P2N1P/PP3PP1/R2Q1R1K w - - 0 18",
+   "moves": [
+    "f3d4",
+    "d7h3",
+    "h1g1",
+    "h3g2"
+   ],
+   "san": [
+    "Nxd4",
+    "Qxh3+",
+    "Kg1",
+    "Qxg2#"
+   ],
+   "finalFen": "r3r1k1/p1p2pp1/1b5p/3p4/3Nb2B/2P5/PP3Pq1/R2Q1RK1 w - - 0 20",
+   "tags": [
+    "mateIn2",
+    "mate",
+    "pin",
+    "kingsideAttack",
+    "short"
+   ]
+  },
+  {
+   "id": "9CkIh",
+   "fen": "r4r2/pp3pkp/2p5/3pPp1q/3p1P2/3Q1R2/PPP3PP/R5K1 b - - 3 18",
+   "moves": [
+    "c6c5",
+    "f3h3",
+    "h5g6",
+    "h3g3",
+    "g7h8",
+    "g3g6"
+   ],
+   "san": [
+    "c5",
+    "Rh3",
+    "Qg6",
+    "Rg3",
+    "Kh8",
+    "Rxg6"
+   ],
+   "finalFen": "r4r1k/pp3p1p/6R1/2ppPp2/3p1P2/3Q4/PPP3PP/R5K1 b - - 0 21",
+   "tags": [
+    "crushing",
+    "pin",
+    "long"
+   ]
+  },
+  {
+   "id": "9CkIh~m",
+   "fen": "r5k1/ppp3pp/3q1r2/3P1p2/3PpP1Q/2P5/PP3PKP/R4R2 w - - 3 18",
+   "moves": [
+    "c3c4",
+    "f6h6",
+    "h4g3",
+    "h6g6",
+    "g2h1",
+    "g6g3"
+   ],
+   "san": [
+    "c4",
+    "Rh6",
+    "Qg3",
+    "Rg6",
+    "Kh1",
+    "Rxg3"
+   ],
+   "finalFen": "r5k1/ppp3pp/3q4/3P1p2/2PPpP2/6r1/PP3P1P/R4R1K w - - 0 21",
+   "tags": [
+    "crushing",
+    "pin",
+    "long"
+   ]
+  },
+  {
+   "id": "0CR44",
+   "fen": "r2q4/4b1kp/6p1/2ppPr2/3P4/2P2N2/P4RQP/R5K1 w - - 0 27",
+   "moves": [
+    "f3d2",
+    "f5g5",
+    "d2f3",
+    "g5g2"
+   ],
+   "san": [
+    "Nd2",
+    "Rg5",
+    "Nf3",
+    "Rxg2+"
+   ],
+   "finalFen": "r2q4/4b1kp/6p1/2ppP3/3P4/2P2N2/P4RrP/R5K1 w - - 0 29",
+   "tags": [
+    "crushing",
+    "pin",
+    "short"
+   ]
+  },
+  {
+   "id": "0CR44~m",
+   "fen": "r5k1/p4rqp/2p2n2/3p4/2PPpR2/6P1/4B1KP/R2Q4 b - - 0 27",
+   "moves": [
+    "f6d7",
+    "f4g4",
+    "d7f6",
+    "g4g7"
+   ],
+   "san": [
+    "Nd7",
+    "Rg4",
+    "Nf6",
+    "Rxg7+"
+   ],
+   "finalFen": "r5k1/p4rRp/2p2n2/3p4/2PPp3/6P1/4B1KP/R2Q4 b - - 0 29",
+   "tags": [
+    "crushing",
+    "pin",
+    "short"
+   ]
+  },
+  {
+   "id": "NCP9T",
+   "fen": "1kr5/p3R3/7p/5Pp1/6P1/6K1/PP1R1P1P/6r1 w - - 1 32",
+   "moves": [
+    "g3h3",
+    "h6h5",
+    "g4h5",
+    "c8h8",
+    "e7e8",
+    "h8e8"
+   ],
+   "san": [
+    "Kh3",
+    "h5",
+    "gxh5",
+    "Rh8",
+    "Re8+",
+    "Rxe8"
+   ],
+   "finalFen": "1k2r3/p7/8/5PpP/8/7K/PP1R1P1P/6r1 w - - 0 35",
+   "tags": [
+    "crushing",
+    "rookEndgame",
+    "long"
+   ]
+  },
+  {
+   "id": "NCP9T~m",
+   "fen": "6R1/pp1r1p1p/6k1/6p1/5pP1/7P/P3r3/1KR5 b - - 1 32",
+   "moves": [
+    "g6h6",
+    "h3h4",
+    "g5h4",
+    "c1h1",
+    "e2e1",
+    "h1e1"
+   ],
+   "san": [
+    "Kh6",
+    "h4",
+    "gxh4",
+    "Rh1",
+    "Re1+",
+    "Rxe1"
+   ],
+   "finalFen": "6R1/pp1r1p1p/7k/8/5pPp/8/P7/1K2R3 b - - 0 35",
+   "tags": [
+    "crushing",
+    "rookEndgame",
+    "long"
+   ]
+  },
+  {
+   "id": "spQRx",
+   "fen": "8/8/5K2/5p2/6k1/3R2Pr/8/8 w - - 16 56",
+   "moves": [
+    "f6e5",
+    "f5f4"
+   ],
+   "san": [
+    "Ke5",
+    "f4"
+   ],
+   "finalFen": "8/8/8/4K3/5pk1/3R2Pr/8/8 w - - 0 57",
+   "tags": [
+    "crushing",
+    "rookEndgame",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "spQRx~m",
+   "fen": "8/8/3r2pR/6K1/5P2/5k2/8/8 b - - 16 56",
+   "moves": [
+    "f3e4",
+    "f4f5"
+   ],
+   "san": [
+    "Ke4",
+    "f5"
+   ],
+   "finalFen": "8/8/3r2pR/5PK1/4k3/8/8/8 b - - 0 57",
+   "tags": [
+    "crushing",
+    "rookEndgame",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "6Jh1x",
+   "fen": "2r5/1KP5/8/4k3/7p/7P/4p3/2R5 b - - 1 49",
+   "moves": [
+    "c8e8",
+    "c1e1",
+    "e5f4",
+    "e1e2",
+    "e8e2",
+    "c7c8q"
+   ],
+   "san": [
+    "Re8",
+    "Re1",
+    "Kf4",
+    "Rxe2",
+    "Rxe2",
+    "c8=Q"
+   ],
+   "finalFen": "2Q5/1K6/8/8/5k1p/7P/4r3/8 b - - 0 52",
+   "tags": [
+    "crushing",
+    "deflection",
+    "advancedPawn",
+    "promotion",
+    "rookEndgame",
+    "long"
+   ]
+  },
+  {
+   "id": "6Jh1x~m",
+   "fen": "2r5/4P3/7p/7P/4K3/8/1kp5/2R5 w - - 1 49",
+   "moves": [
+    "c1e1",
+    "c8e8",
+    "e4f5",
+    "e8e7",
+    "e1e7",
+    "c2c1q"
+   ],
+   "san": [
+    "Re1",
+    "Re8",
+    "Kf5",
+    "Rxe7",
+    "Rxe7",
+    "c1=Q"
+   ],
+   "finalFen": "8/4R3/7p/5K1P/8/8/1k6/2q5 w - - 0 52",
+   "tags": [
+    "crushing",
+    "deflection",
+    "advancedPawn",
+    "promotion",
+    "rookEndgame",
+    "long"
+   ]
+  },
+  {
+   "id": "069il",
+   "fen": "r2qr1k1/1p3ppp/p1p2nb1/8/4P3/1P5P/PBQN1PP1/R3R1K1 w - - 1 17",
+   "moves": [
+    "c2c4",
+    "d8d2",
+    "b2f6",
+    "g7f6"
+   ],
+   "san": [
+    "Qc4",
+    "Qxd2",
+    "Bxf6",
+    "gxf6"
+   ],
+   "finalFen": "r3r1k1/1p3p1p/p1p2pb1/8/2Q1P3/1P5P/P2q1PP1/R3R1K1 w - - 0 19",
+   "tags": [
+    "crushing",
+    "hangingPiece",
+    "short"
+   ]
+  },
+  {
+   "id": "069il~m",
+   "fen": "r3r1k1/pbqn1pp1/1p5p/4p3/8/P1P2NB1/1P3PPP/R2QR1K1 b - - 1 17",
+   "moves": [
+    "c7c5",
+    "d1d7",
+    "b7f3",
+    "g2f3"
+   ],
+   "san": [
+    "Qc5",
+    "Qxd7",
+    "Bxf3",
+    "gxf3"
+   ],
+   "finalFen": "r3r1k1/p2Q1pp1/1p5p/2q1p3/8/P1P2PB1/1P3P1P/R3R1K1 b - - 0 19",
+   "tags": [
+    "crushing",
+    "hangingPiece",
+    "short"
+   ]
+  },
+  {
+   "id": "cWlcD",
+   "fen": "8/p4p2/2p2Pk1/1p1p2pp/1P4P1/2P4P/2r2R2/5K2 b - - 1 40",
+   "moves": [
+    "h5g4",
+    "f2c2"
+   ],
+   "san": [
+    "hxg4",
+    "Rxc2"
+   ],
+   "finalFen": "8/p4p2/2p2Pk1/1p1p2p1/1P4p1/2P4P/2R5/5K2 b - - 0 41",
+   "tags": [
+    "crushing",
+    "hangingPiece",
+    "rookEndgame",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "cWlcD~m",
+   "fen": "5k2/2R2r2/2p4p/1p4p1/1P1P2PP/2P2pK1/P4P2/8 w - - 1 40",
+   "moves": [
+    "h4g5",
+    "f7c7"
+   ],
+   "san": [
+    "hxg5",
+    "Rxc7"
+   ],
+   "finalFen": "5k2/2r5/2p4p/1p4P1/1P1P2P1/2P2pK1/P4P2/8 w - - 0 41",
+   "tags": [
+    "crushing",
+    "hangingPiece",
+    "rookEndgame",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "YJNLD",
+   "fen": "2B2k2/pp5p/2p5/2n1p3/1PPbPp1q/P6P/4Q1P1/3N3K b - - 0 28",
+   "moves": [
+    "c5e4",
+    "e2e4"
+   ],
+   "san": [
+    "Nxe4",
+    "Qxe4"
+   ],
+   "finalFen": "2B2k2/pp5p/2p5/4p3/1PPbQp1q/P6P/6P1/3N3K b - - 0 29",
+   "tags": [
+    "crushing",
+    "hangingPiece",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "YJNLD~m",
+   "fen": "3n3k/4q1p1/p6p/1ppBpP1Q/2N1P3/2P5/PP5P/2b2K2 w - - 0 28",
+   "moves": [
+    "c4e5",
+    "e7e5"
+   ],
+   "san": [
+    "Nxe5",
+    "Qxe5"
+   ],
+   "finalFen": "3n3k/6p1/p6p/1ppBqP1Q/4P3/2P5/PP5P/2b2K2 w - - 0 29",
+   "tags": [
+    "crushing",
+    "hangingPiece",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "yXCrM",
+   "fen": "2r3k1/5ppp/bq2p3/p2pPnP1/5PR1/NP3NbP/P2Q4/2BK4 b - - 0 27",
+   "moves": [
+    "b6g1",
+    "f3g1"
+   ],
+   "san": [
+    "Qg1+",
+    "Nxg1"
+   ],
+   "finalFen": "2r3k1/5ppp/b3p3/p2pPnP1/5PR1/NP4bP/P2Q4/2BK2N1 b - - 0 28",
+   "tags": [
+    "crushing",
+    "hangingPiece",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "yXCrM~m",
+   "fen": "2bk4/p2q4/np3nBp/5pr1/P2PpNp1/BQ2P3/5PPP/2R3K1 w - - 0 27",
+   "moves": [
+    "b3g8",
+    "f6g8"
+   ],
+   "san": [
+    "Qg8+",
+    "Nxg8"
+   ],
+   "finalFen": "2bk2n1/p2q4/np4Bp/5pr1/P2PpNp1/B3P3/5PPP/2R3K1 w - - 0 28",
+   "tags": [
+    "crushing",
+    "hangingPiece",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "C3gv2",
+   "fen": "4r3/R1p2k2/3p1pp1/2r2p1p/1pN2Pn1/1P2PKP1/2P3P1/4R3 b - - 3 39",
+   "moves": [
+    "d6d5",
+    "c4d6",
+    "f7e7",
+    "d6e8"
+   ],
+   "san": [
+    "d5",
+    "Nd6+",
+    "Ke7",
+    "Nxe8"
+   ],
+   "finalFen": "4N3/R1p1k3/5pp1/2rp1p1p/1p3Pn1/1P2PKP1/2P3P1/4R3 b - - 0 41",
+   "tags": [
+    "crushing",
+    "pin",
+    "short"
+   ]
+  },
+  {
+   "id": "C3gv2~m",
+   "fen": "4r3/2p3p1/1p2pkp1/1Pn2pN1/2R2P1P/3P1PP1/r1P2K2/4R3 w - - 3 39",
+   "moves": [
+    "d3d4",
+    "c5d3",
+    "f2e2",
+    "d3e1"
+   ],
+   "san": [
+    "d4",
+    "Nd3+",
+    "Ke2",
+    "Nxe1"
+   ],
+   "finalFen": "4r3/2p3p1/1p2pkp1/1P3pN1/2RP1P1P/5PP1/r1P1K3/4n3 w - - 0 41",
+   "tags": [
+    "crushing",
+    "pin",
+    "short"
+   ]
+  },
+  {
+   "id": "JgJgO",
+   "fen": "1R6/6kp/4Pp1q/3P4/R1P5/P5pP/6P1/7K w - - 1 34",
+   "moves": [
+    "e6e7",
+    "h6c1"
+   ],
+   "san": [
+    "e7",
+    "Qc1#"
+   ],
+   "finalFen": "1R6/4P1kp/5p2/3P4/R1P5/P5pP/6P1/2q4K w - - 1 35",
+   "tags": [
+    "mateIn1",
+    "mate",
+    "queenRookEndgame",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "JgJgO~m",
+   "fen": "7k/6p1/p5Pp/r1p5/3p4/4pP1Q/6KP/1r6 b - - 1 34",
+   "moves": [
+    "e3e2",
+    "h3c8"
+   ],
+   "san": [
+    "e2",
+    "Qc8#"
+   ],
+   "finalFen": "2Q4k/6p1/p5Pp/r1p5/3p4/5P2/4p1KP/1r6 b - - 1 35",
+   "tags": [
+    "mateIn1",
+    "mate",
+    "queenRookEndgame",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "PKGhN",
+   "fen": "2R5/2P2kpp/8/1p4b1/4n3/P6P/2p2PPK/2B5 b - - 0 41",
+   "moves": [
+    "g5c1",
+    "c8f8",
+    "f7f8",
+    "c7c8q"
+   ],
+   "san": [
+    "Bxc1",
+    "Rf8+",
+    "Kxf8",
+    "c8=Q+"
+   ],
+   "finalFen": "2Q2k2/6pp/8/1p6/4n3/P6P/2p2PPK/2b5 b - - 0 43",
+   "tags": [
+    "crushing",
+    "attraction",
+    "advancedPawn",
+    "promotion",
+    "short"
+   ]
+  },
+  {
+   "id": "PKGhN~m",
+   "fen": "2b5/2P2ppk/p6p/4N3/1P4B1/8/2p2KPP/2r5 w - - 0 41",
+   "moves": [
+    "g4c8",
+    "c1f1",
+    "f2f1",
+    "c2c1q"
+   ],
+   "san": [
+    "Bxc8",
+    "Rf1+",
+    "Kxf1",
+    "c1=Q+"
+   ],
+   "finalFen": "2B5/2P2ppk/p6p/4N3/1P6/8/6PP/2q2K2 w - - 0 43",
+   "tags": [
+    "crushing",
+    "attraction",
+    "advancedPawn",
+    "promotion",
+    "short"
+   ]
+  },
+  {
+   "id": "qqs1r",
+   "fen": "6r1/pppq3k/2np2np/8/3P2pB/N1PR1p2/PP2QPBN/6K1 w - - 0 33",
+   "moves": [
+    "g2f3",
+    "g4f3",
+    "e2f1",
+    "g6h4"
+   ],
+   "san": [
+    "Bxf3",
+    "gxf3",
+    "Qf1",
+    "Nxh4+"
+   ],
+   "finalFen": "6r1/pppq3k/2np3p/8/3P3n/N1PR1p2/PP3P1N/5QK1 w - - 0 35",
+   "tags": [
+    "crushing",
+    "discoveredAttack",
+    "kingsideAttack",
+    "short"
+   ]
+  },
+  {
+   "id": "qqs1r~m",
+   "fen": "6k1/pp2qpbn/n1pr1P2/3p2Pb/8/2NP2NP/PPPQ3K/6R1 b - - 0 33",
+   "moves": [
+    "g7f6",
+    "g5f6",
+    "e7f8",
+    "g3h5"
+   ],
+   "san": [
+    "Bxf6",
+    "gxf6",
+    "Qf8",
+    "Nxh5+"
+   ],
+   "finalFen": "5qk1/pp3p1n/n1pr1P2/3p3N/8/2NP3P/PPPQ3K/6R1 b - - 0 35",
+   "tags": [
+    "crushing",
+    "discoveredAttack",
+    "kingsideAttack",
+    "short"
+   ]
+  },
+  {
+   "id": "qgryh",
+   "fen": "8/p5KP/k7/6R1/6P1/1p6/8/7r w - - 0 44",
+   "moves": [
+    "h7h8q",
+    "h1h8",
+    "g7h8",
+    "b3b2",
+    "g5h5",
+    "b2b1q"
+   ],
+   "san": [
+    "h8=Q",
+    "Rxh8",
+    "Kxh8",
+    "b2",
+    "Rh5",
+    "b1=Q"
+   ],
+   "finalFen": "7K/p7/k7/7R/6P1/8/8/1q6 w - - 0 47",
+   "tags": [
+    "crushing",
+    "advancedPawn",
+    "promotion",
+    "long"
+   ]
+  },
+  {
+   "id": "qgryh~m",
+   "fen": "7R/8/1P6/6p1/6r1/K7/P5kp/8 b - - 0 44",
+   "moves": [
+    "h2h1q",
+    "h8h1",
+    "g2h1",
+    "b6b7",
+    "g4h4",
+    "b7b8q"
+   ],
+   "san": [
+    "h1=Q",
+    "Rxh1",
+    "Kxh1",
+    "b7",
+    "Rh4",
+    "b8=Q"
+   ],
+   "finalFen": "1Q6/8/8/6p1/7r/K7/P7/7k b - - 0 47",
+   "tags": [
+    "crushing",
+    "advancedPawn",
+    "promotion",
+    "long"
+   ]
+  },
+  {
+   "id": "p5BrZ",
+   "fen": "8/4R1P1/8/3r4/6K1/8/4p3/3k4 b - - 0 62",
+   "moves": [
+    "e2e1q",
+    "e7e1",
+    "d1e1",
+    "g7g8q"
+   ],
+   "san": [
+    "e1=Q",
+    "Rxe1+",
+    "Kxe1",
+    "g8=Q"
+   ],
+   "finalFen": "6Q1/8/8/3r4/6K1/8/8/4k3 b - - 0 64",
+   "tags": [
+    "crushing",
+    "advancedPawn",
+    "promotion",
+    "short"
+   ]
+  },
+  {
+   "id": "p5BrZ~m",
+   "fen": "3K4/4P3/8/6k1/3R4/8/4r1p1/8 w - - 0 62",
+   "moves": [
+    "e7e8q",
+    "e2e8",
+    "d8e8",
+    "g2g1q"
+   ],
+   "san": [
+    "e8=Q",
+    "Rxe8+",
+    "Kxe8",
+    "g1=Q"
+   ],
+   "finalFen": "4K3/8/8/6k1/3R4/8/8/6q1 w - - 0 64",
+   "tags": [
+    "crushing",
+    "advancedPawn",
+    "promotion",
+    "short"
+   ]
+  },
+  {
+   "id": "j0qyE",
+   "fen": "8/5p2/5k2/p4p2/8/1PPp1R2/r7/3K2R1 w - - 1 36",
+   "moves": [
+    "f3d3",
+    "a2a1",
+    "d1d2",
+    "a1g1"
+   ],
+   "san": [
+    "Rxd3",
+    "Ra1+",
+    "Kd2",
+    "Rxg1"
+   ],
+   "finalFen": "8/5p2/5k2/p4p2/8/1PPR4/3K4/6r1 w - - 0 38",
+   "tags": [
+    "crushing",
+    "skewer",
+    "rookEndgame",
+    "short"
+   ]
+  },
+  {
+   "id": "j0qyE~m",
+   "fen": "3k2r1/R7/1ppP1r2/8/P4P2/5K2/5P2/8 b - - 1 36",
+   "moves": [
+    "f6d6",
+    "a7a8",
+    "d8d7",
+    "a8g8"
+   ],
+   "san": [
+    "Rxd6",
+    "Ra8+",
+    "Kd7",
+    "Rxg8"
+   ],
+   "finalFen": "6R1/3k4/1ppr4/8/P4P2/5K2/5P2/8 b - - 0 38",
+   "tags": [
+    "crushing",
+    "skewer",
+    "rookEndgame",
+    "short"
+   ]
+  },
+  {
+   "id": "Zjk3J",
+   "fen": "8/pppk4/3p4/3P1p1p/PP3Rr1/4PpPK/5P2/8 w - - 5 36",
+   "moves": [
+    "f4g4",
+    "h5g4",
+    "h3h4",
+    "c7c5",
+    "d5c6",
+    "b7c6",
+    "h4g5",
+    "d7e6"
+   ],
+   "san": [
+    "Rxg4",
+    "hxg4+",
+    "Kh4",
+    "c5",
+    "dxc6+",
+    "bxc6",
+    "Kg5",
+    "Ke6"
+   ],
+   "finalFen": "8/p7/2ppk3/5pK1/PP4p1/4PpP1/5P2/8 w - - 2 40",
+   "tags": [
+    "crushing",
+    "defensiveMove",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "Zjk3J~m",
+   "fen": "8/5p2/4pPpk/pp3rR1/3p1P1P/3P4/PPPK4/8 b - - 5 36",
+   "moves": [
+    "f5g5",
+    "h4g5",
+    "h6h5",
+    "c2c4",
+    "d4c3",
+    "b2c3",
+    "h5g4",
+    "d2e3"
+   ],
+   "san": [
+    "Rxg5",
+    "hxg5+",
+    "Kh5",
+    "c4",
+    "dxc3+",
+    "bxc3",
+    "Kg4",
+    "Ke3"
+   ],
+   "finalFen": "8/5p2/4pPp1/pp4P1/5Pk1/2PPK3/P7/8 b - - 2 40",
+   "tags": [
+    "crushing",
+    "defensiveMove",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "11pYZ",
+   "fen": "8/5rpk/7p/8/3Q4/B4NKP/R2n2P1/5q2 b - - 3 42",
+   "moves": [
+    "d2f3",
+    "d4e4",
+    "g7g6",
+    "g2f3"
+   ],
+   "san": [
+    "Nxf3",
+    "Qe4+",
+    "g6",
+    "gxf3"
+   ],
+   "finalFen": "8/5r1k/6pp/8/4Q3/B4PKP/R7/5q2 b - - 0 44",
+   "tags": [
+    "crushing",
+    "intermezzo",
+    "short"
+   ]
+  },
+  {
+   "id": "11pYZ~m",
+   "fen": "5Q2/r2N2p1/b4nkp/3q4/8/7P/5RPK/8 w - - 3 42",
+   "moves": [
+    "d7f6",
+    "d5e5",
+    "g2g3",
+    "g7f6"
+   ],
+   "san": [
+    "Nxf6",
+    "Qe5+",
+    "g3",
+    "gxf6"
+   ],
+   "finalFen": "5Q2/r7/b4pkp/4q3/8/6PP/5R1K/8 w - - 0 44",
+   "tags": [
+    "crushing",
+    "intermezzo",
+    "short"
+   ]
+  },
+  {
+   "id": "1E2zU",
+   "fen": "6k1/4rpp1/3r3p/p2N4/PbB5/1Pq2Q1P/R2p1PP1/3R2K1 b - - 8 31",
+   "moves": [
+    "c3f3",
+    "d5e7",
+    "g8f8",
+    "g2f3"
+   ],
+   "san": [
+    "Qxf3",
+    "Nxe7+",
+    "Kf8",
+    "gxf3"
+   ],
+   "finalFen": "5k2/4Npp1/3r3p/p7/PbB5/1P3P1P/R2p1P2/3R2K1 b - - 0 33",
+   "tags": [
+    "crushing",
+    "hangingPiece",
+    "intermezzo",
+    "short"
+   ]
+  },
+  {
+   "id": "1E2zU~m",
+   "fen": "3r2k1/r2P1pp1/1pQ2q1p/pBb5/P2n4/3R3P/4RPP1/6K1 w - - 8 31",
+   "moves": [
+    "c6f6",
+    "d4e2",
+    "g1f1",
+    "g7f6"
+   ],
+   "san": [
+    "Qxf6",
+    "Nxe2+",
+    "Kf1",
+    "gxf6"
+   ],
+   "finalFen": "3r2k1/r2P1p2/1p3p1p/pBb5/P7/3R3P/4nPP1/5K2 w - - 0 33",
+   "tags": [
+    "crushing",
+    "hangingPiece",
+    "intermezzo",
+    "short"
+   ]
+  },
+  {
+   "id": "1KWbk",
+   "fen": "3r2k1/p3bqpp/2b1p3/2p2p2/8/2PNB1QP/PP3PP1/R5K1 w - - 2 26",
+   "moves": [
+    "d3c5",
+    "f5f4",
+    "e3f4",
+    "e7c5"
+   ],
+   "san": [
+    "Nxc5",
+    "f4",
+    "Bxf4",
+    "Bxc5"
+   ],
+   "finalFen": "3r2k1/p4qpp/2b1p3/2b5/5B2/2P3QP/PP3PP1/R5K1 w - - 0 28",
+   "tags": [
+    "crushing",
+    "deflection",
+    "fork",
+    "short"
+   ]
+  },
+  {
+   "id": "1KWbk~m",
+   "fen": "r5k1/pp3pp1/2pnb1qp/8/2P2P2/2B1P3/P3BQPP/3R2K1 b - - 2 26",
+   "moves": [
+    "d6c4",
+    "f4f5",
+    "e6f5",
+    "e2c4"
+   ],
+   "san": [
+    "Nxc4",
+    "f5",
+    "Bxf5",
+    "Bxc4"
+   ],
+   "finalFen": "r5k1/pp3pp1/2p3qp/5b2/2B5/2B1P3/P4QPP/3R2K1 b - - 0 28",
+   "tags": [
+    "crushing",
+    "deflection",
+    "fork",
+    "short"
+   ]
+  },
+  {
+   "id": "21ViC",
+   "fen": "4b2r/r6k/6p1/3BQ1Rn/3P1P1P/p1qN4/2P5/2K5 b - - 0 33",
+   "moves": [
+    "c3c7",
+    "g5h5",
+    "g6h5",
+    "d5e4",
+    "e8g6",
+    "e5h5",
+    "h7g8",
+    "h5g6"
+   ],
+   "san": [
+    "Qc7",
+    "Rxh5+",
+    "gxh5",
+    "Be4+",
+    "Bg6",
+    "Qxh5+",
+    "Kg8",
+    "Qxg6+"
+   ],
+   "finalFen": "6kr/r1q5/6Q1/8/3PBP1P/p2N4/2P5/2K5 b - - 0 37",
+   "tags": [
+    "crushing",
+    "deflection",
+    "sacrifice",
+    "pin",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "21ViC~m",
+   "fen": "2k5/2p5/P1Qn4/3p1p1p/3bq1rN/6P1/R6K/4B2R w - - 0 33",
+   "moves": [
+    "c6c2",
+    "g4h4",
+    "g3h4",
+    "d4e5",
+    "e1g3",
+    "e4h4",
+    "h2g1",
+    "h4g3"
+   ],
+   "san": [
+    "Qc2",
+    "Rxh4+",
+    "gxh4",
+    "Be5+",
+    "Bg3",
+    "Qxh4+",
+    "Kg1",
+    "Qxg3+"
+   ],
+   "finalFen": "2k5/2p5/P2n4/3pbp1p/8/6q1/R1Q5/6KR w - - 0 37",
+   "tags": [
+    "crushing",
+    "deflection",
+    "sacrifice",
+    "pin",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "tMEri",
+   "fen": "5r1k/4q1p1/p2pP2p/1p6/1P2Q3/PB6/1BP3PP/6K1 w - - 1 27",
+   "moves": [
+    "e4g6",
+    "e7a7",
+    "b2d4",
+    "a7d4",
+    "g1h1",
+    "f8f1"
+   ],
+   "san": [
+    "Qg6",
+    "Qa7+",
+    "Bd4",
+    "Qxd4+",
+    "Kh1",
+    "Rf1#"
+   ],
+   "finalFen": "7k/6p1/p2pP1Qp/1p6/1P1q4/PB6/2P3PP/5r1K w - - 2 30",
+   "tags": [
+    "mateIn3",
+    "mate",
+    "backRankMate",
+    "long"
+   ]
+  },
+  {
+   "id": "tMEri~m",
+   "fen": "6k1/1bp3pp/pb6/1p2q3/1P6/P2Pp2P/4Q1P1/5R1K b - - 1 27",
+   "moves": [
+    "e5g3",
+    "e2a2",
+    "b7d5",
+    "a2d5",
+    "g8h8",
+    "f1f8"
+   ],
+   "san": [
+    "Qg3",
+    "Qa2+",
+    "Bd5",
+    "Qxd5+",
+    "Kh8",
+    "Rf8#"
+   ],
+   "finalFen": "5R1k/2p3pp/pb6/1p1Q4/1P6/P2Pp1qP/6P1/7K b - - 2 30",
+   "tags": [
+    "mateIn3",
+    "mate",
+    "backRankMate",
+    "long"
+   ]
+  },
+  {
+   "id": "08VjT",
+   "fen": "3r2k1/1bQ3p1/p2p3p/3qp1b1/1p6/1P1B4/P1P3PP/1K3R2 b - - 4 25",
+   "moves": [
+    "d5c6",
+    "c7f7",
+    "g8h8",
+    "f7f8",
+    "d8f8",
+    "f1f8"
+   ],
+   "san": [
+    "Qc6",
+    "Qf7+",
+    "Kh8",
+    "Qf8+",
+    "Rxf8",
+    "Rxf8#"
+   ],
+   "finalFen": "5R1k/1b4p1/p1qp3p/4p1b1/1p6/1P1B4/P1P3PP/1K6 b - - 0 28",
+   "tags": [
+    "mateIn3",
+    "mate",
+    "sacrifice",
+    "kingsideAttack",
+    "long"
+   ]
+  },
+  {
+   "id": "08VjT~m",
+   "fen": "1k3r2/p1p3pp/1p1b4/1P6/3QP1B1/P2P3P/1Bq3P1/3R2K1 w - - 4 25",
+   "moves": [
+    "d4c3",
+    "c2f2",
+    "g1h1",
+    "f2f1",
+    "d1f1",
+    "f8f1"
+   ],
+   "san": [
+    "Qc3",
+    "Qf2+",
+    "Kh1",
+    "Qf1+",
+    "Rxf1",
+    "Rxf1#"
+   ],
+   "finalFen": "1k6/p1p3pp/1p1b4/1P6/4P1B1/P1QP3P/1B4P1/5r1K w - - 0 28",
+   "tags": [
+    "mateIn3",
+    "mate",
+    "sacrifice",
+    "kingsideAttack",
+    "long"
+   ]
+  },
+  {
+   "id": "LYKY0",
+   "fen": "r5k1/pQ3ppp/8/8/B1pp4/4q3/PP5P/5R1K b - - 0 26",
+   "moves": [
+    "a8d8",
+    "b7f7",
+    "g8h8",
+    "f7f8",
+    "d8f8",
+    "f1f8"
+   ],
+   "san": [
+    "Rd8",
+    "Qxf7+",
+    "Kh8",
+    "Qf8+",
+    "Rxf8",
+    "Rxf8#"
+   ],
+   "finalFen": "5R1k/p5pp/8/8/B1pp4/4q3/PP5P/7K b - - 0 29",
+   "tags": [
+    "mateIn3",
+    "mate",
+    "backRankMate",
+    "sacrifice",
+    "long"
+   ]
+  },
+  {
+   "id": "LYKY0~m",
+   "fen": "5r1k/pp5p/4Q3/b1PP4/8/8/Pq3PPP/R5K1 w - - 0 26",
+   "moves": [
+    "a1d1",
+    "b2f2",
+    "g1h1",
+    "f2f1",
+    "d1f1",
+    "f8f1"
+   ],
+   "san": [
+    "Rd1",
+    "Qxf2+",
+    "Kh1",
+    "Qf1+",
+    "Rxf1",
+    "Rxf1#"
+   ],
+   "finalFen": "7k/pp5p/4Q3/b1PP4/8/8/P5PP/5r1K w - - 0 29",
+   "tags": [
+    "mateIn3",
+    "mate",
+    "backRankMate",
+    "sacrifice",
+    "long"
+   ]
+  },
+  {
+   "id": "ABCL2",
+   "fen": "3r2k1/1b4pp/1p2pr2/p5N1/8/PP2n1P1/1BR2bBP/4R2K w - - 1 27",
+   "moves": [
+    "b2f6",
+    "b7g2"
+   ],
+   "san": [
+    "Bxf6",
+    "Bxg2#"
+   ],
+   "finalFen": "3r2k1/6pp/1p2pB2/p5N1/8/PP2n1P1/2R2bbP/4R2K w - - 0 28",
+   "tags": [
+    "mateIn1",
+    "mate",
+    "kingsideAttack",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "ABCL2~m",
+   "fen": "4r2k/1br2Bbp/pp2N1p1/8/P5n1/1P2PR2/1B4PP/3R2K1 b - - 1 27",
+   "moves": [
+    "b7f3",
+    "b2g7"
+   ],
+   "san": [
+    "Bxf3",
+    "Bxg7#"
+   ],
+   "finalFen": "4r2k/2r2BBp/pp2N1p1/8/P5n1/1P2Pb2/6PP/3R2K1 b - - 0 28",
+   "tags": [
+    "mateIn1",
+    "mate",
+    "kingsideAttack",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "UTR0G",
+   "fen": "rn1qk2r/5ppp/2p1p3/pp3bN1/1b1P2n1/1QN1PP2/P3B2P/R1B2RK1 w kq - 0 13",
+   "moves": [
+    "f3g4",
+    "d8g5",
+    "e3e4",
+    "g5d8",
+    "e4f5",
+    "d8d4"
+   ],
+   "san": [
+    "fxg4",
+    "Qxg5",
+    "e4",
+    "Qd8",
+    "exf5",
+    "Qxd4+"
+   ],
+   "finalFen": "rn2k2r/5ppp/2p1p3/pp3P2/1b1q2P1/1QN5/P3B2P/R1B2RK1 w kq - 0 16",
+   "tags": [
+    "crushing",
+    "hangingPiece",
+    "pin",
+    "long"
+   ]
+  },
+  {
+   "id": "UTR0G~m",
+   "fen": "r1b2rk1/p3b2p/1qn1pp2/1B1p2N1/PP3Bn1/2P1P3/5PPP/RN1QK2R b KQ - 0 13",
+   "moves": [
+    "f6g5",
+    "d1g4",
+    "e6e5",
+    "g4d1",
+    "e5f4",
+    "d1d5"
+   ],
+   "san": [
+    "fxg5",
+    "Qxg4",
+    "e5",
+    "Qd1",
+    "exf4",
+    "Qxd5+"
+   ],
+   "finalFen": "r1b2rk1/p3b2p/1qn5/1B1Q2p1/PP3p2/2P1P3/5PPP/RN2K2R b KQ - 0 16",
+   "tags": [
+    "crushing",
+    "hangingPiece",
+    "pin",
+    "long"
+   ]
+  },
+  {
+   "id": "KnAMG",
+   "fen": "6k1/1p4p1/p1p4p/3p1rq1/3Pp1N1/2P5/PP2K1Q1/5R2 w - - 0 39",
+   "moves": [
+    "g4h6",
+    "g7h6",
+    "g2g5",
+    "f5g5"
+   ],
+   "san": [
+    "Nxh6+",
+    "gxh6",
+    "Qxg5+",
+    "Rxg5"
+   ],
+   "finalFen": "6k1/1p6/p1p4p/3p2r1/3Pp3/2P5/PP2K3/5R2 w - - 0 41",
+   "tags": [
+    "crushing",
+    "hangingPiece",
+    "short"
+   ]
+  },
+  {
+   "id": "KnAMG~m",
+   "fen": "5r2/pp2k1q1/2p5/3pP1n1/3P1RQ1/P1P4P/1P4P1/6K1 b - - 0 39",
+   "moves": [
+    "g5h3",
+    "g2h3",
+    "g7g4",
+    "f4g4"
+   ],
+   "san": [
+    "Nxh3+",
+    "gxh3",
+    "Qxg4+",
+    "Rxg4"
+   ],
+   "finalFen": "5r2/pp2k3/2p5/3pP3/3P2R1/P1P4P/1P6/6K1 b - - 0 41",
+   "tags": [
+    "crushing",
+    "hangingPiece",
+    "short"
+   ]
+  },
+  {
+   "id": "mFqus",
+   "fen": "3r2k1/1p3ppp/pq6/8/P3B3/5PNb/1PP1Qb1P/R1B3K1 w - - 0 25",
+   "moves": [
+    "e2f2",
+    "d8d1",
+    "g3f1",
+    "d1f1"
+   ],
+   "san": [
+    "Qxf2",
+    "Rd1+",
+    "Nf1",
+    "Rxf1#"
+   ],
+   "finalFen": "6k1/1p3ppp/pq6/8/P3B3/5P1b/1PP2Q1P/R1B2rK1 w - - 0 27",
+   "tags": [
+    "mateIn2",
+    "mate",
+    "kingsideAttack",
+    "short"
+   ]
+  },
+  {
+   "id": "mFqus~m",
+   "fen": "r1b3k1/1pp1qB1p/5pnB/p3b3/8/PQ6/1P3PPP/3R2K1 b - - 0 25",
+   "moves": [
+    "e7f7",
+    "d1d8",
+    "g6f8",
+    "d8f8"
+   ],
+   "san": [
+    "Qxf7",
+    "Rd8+",
+    "Nf8",
+    "Rxf8#"
+   ],
+   "finalFen": "r1b2Rk1/1pp2q1p/5p1B/p3b3/8/PQ6/1P3PPP/6K1 b - - 0 27",
+   "tags": [
+    "mateIn2",
+    "mate",
+    "kingsideAttack",
+    "short"
+   ]
+  },
+  {
+   "id": "XbfXS",
+   "fen": "r4rk1/bpp3p1/p2p2qp/3bp3/1P6/P1PP3P/1B1Q1PPN/R4RK1 w - - 1 21",
+   "moves": [
+    "g2g3",
+    "g6g3"
+   ],
+   "san": [
+    "g3",
+    "Qxg3#"
+   ],
+   "finalFen": "r4rk1/bpp3p1/p2p3p/3bp3/1P6/P1PP2qP/1B1Q1P1N/R4RK1 w - - 0 22",
+   "tags": [
+    "mateIn1",
+    "mate",
+    "pin",
+    "kingsideAttack",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "XbfXS~m",
+   "fen": "r4rk1/1b1q1ppn/p1pp3p/1p6/3BP3/P2P2QP/BPP3P1/R4RK1 b - - 1 21",
+   "moves": [
+    "g7g6",
+    "g3g6"
+   ],
+   "san": [
+    "g6",
+    "Qxg6#"
+   ],
+   "finalFen": "r4rk1/1b1q1p1n/p1pp2Qp/1p6/3BP3/P2P3P/BPP3P1/R4RK1 b - - 0 22",
+   "tags": [
+    "mateIn1",
+    "mate",
+    "pin",
+    "kingsideAttack",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "djudB",
+   "fen": "r1b1kb2/pp1n1p2/4p3/3pP2r/3n4/3B1N1q/PP3P1P/R1BQ1RK1 w q - 0 17",
+   "moves": [
+    "f3d4",
+    "h3h2"
+   ],
+   "san": [
+    "Nxd4",
+    "Qxh2#"
+   ],
+   "finalFen": "r1b1kb2/pp1n1p2/4p3/3pP2r/3N4/3B4/PP3P1q/R1BQ1RK1 w q - 0 18",
+   "tags": [
+    "mateIn1",
+    "mate",
+    "kingsideAttack",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "djudB~m",
+   "fen": "r1bq1rk1/pp3p1p/3b1n1Q/3N4/3Pp2R/4P3/PP1N1P2/R1B1KB2 b Q - 0 17",
+   "moves": [
+    "f6d5",
+    "h6h7"
+   ],
+   "san": [
+    "Nxd5",
+    "Qxh7#"
+   ],
+   "finalFen": "r1bq1rk1/pp3p1Q/3b4/3n4/3Pp2R/4P3/PP1N1P2/R1B1KB2 b Q - 0 18",
+   "tags": [
+    "mateIn1",
+    "mate",
+    "kingsideAttack",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "NZvxf",
+   "fen": "rn1q1rk1/pp1bbpp1/2p4p/2PpN3/3PnN1P/3B1P2/PPQ3P1/R1B2RK1 b - - 0 15",
+   "moves": [
+    "e4g3",
+    "d3h7",
+    "g8h8",
+    "e5f7",
+    "f8f7",
+    "f4g6",
+    "h8h7",
+    "g6f8",
+    "h7g8",
+    "c2h7",
+    "g8f8",
+    "h7h8"
+   ],
+   "san": [
+    "Ng3",
+    "Bh7+",
+    "Kh8",
+    "Nxf7+",
+    "Rxf7",
+    "Ng6+",
+    "Kxh7",
+    "Nf8+",
+    "Kg8",
+    "Qh7+",
+    "Kxf8",
+    "Qh8#"
+   ],
+   "finalFen": "rn1q1k1Q/pp1bbrp1/2p4p/2Pp4/3P3P/5Pn1/PP4P1/R1B2RK1 b - - 1 21",
+   "tags": [
+    "mateIn5",
+    "mate",
+    "deflection",
+    "doubleCheck",
+    "sacrifice",
+    "kingsideAttack",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "NZvxf~m",
+   "fen": "r1b2rk1/ppq3p1/3b1p2/3pNn1p/2pPn3/2P4P/PP1BBPP1/RN1Q1RK1 w - - 0 15",
+   "moves": [
+    "e5g6",
+    "d6h2",
+    "g1h1",
+    "e4f2",
+    "f1f2",
+    "f5g3",
+    "h1h2",
+    "g3f1",
+    "h2g1",
+    "c7h2",
+    "g1f1",
+    "h2h1"
+   ],
+   "san": [
+    "Ng6",
+    "Bh2+",
+    "Kh1",
+    "Nxf2+",
+    "Rxf2",
+    "Ng3+",
+    "Kxh2",
+    "Nf1+",
+    "Kg1",
+    "Qh2+",
+    "Kxf1",
+    "Qh1#"
+   ],
+   "finalFen": "r1b2rk1/pp4p1/5pN1/3p3p/2pP4/2P4P/PP1BBRP1/RN1Q1K1q w - - 1 21",
+   "tags": [
+    "mateIn5",
+    "mate",
+    "deflection",
+    "doubleCheck",
+    "sacrifice",
+    "kingsideAttack",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "6h1wj",
+   "fen": "r3r1k1/pppb2pp/1b6/3PRp2/1q3B2/1N3Q2/PP3PPP/R5K1 w - - 1 18",
+   "moves": [
+    "a1e1",
+    "b4e1",
+    "e5e1",
+    "e8e1"
+   ],
+   "san": [
+    "Rae1",
+    "Qxe1+",
+    "Rxe1",
+    "Rxe1#"
+   ],
+   "finalFen": "r5k1/pppb2pp/1b6/3P1p2/5B2/1N3Q2/PP3PPP/4r1K1 w - - 0 20",
+   "tags": [
+    "mateIn2",
+    "mate",
+    "xRayAttack",
+    "kingsideAttack",
+    "short"
+   ]
+  },
+  {
+   "id": "6h1wj~m",
+   "fen": "r5k1/pp3ppp/1n3q2/1Q3b2/3prP2/1B6/PPPB2PP/R3R1K1 b - - 1 18",
+   "moves": [
+    "a8e8",
+    "b5e8",
+    "e4e8",
+    "e1e8"
+   ],
+   "san": [
+    "Rae8",
+    "Qxe8+",
+    "Rxe8",
+    "Rxe8#"
+   ],
+   "finalFen": "4R1k1/pp3ppp/1n3q2/5b2/3p1P2/1B6/PPPB2PP/R5K1 b - - 0 20",
+   "tags": [
+    "mateIn2",
+    "mate",
+    "xRayAttack",
+    "kingsideAttack",
+    "short"
+   ]
+  },
+  {
+   "id": "fLaC0",
+   "fen": "2r2rk1/1q3pp1/p3p2p/1p1N1b2/8/P3PQ2/1P3PPP/R2R2K1 b - - 0 25",
+   "moves": [
+    "f5c2",
+    "d5f6",
+    "g7f6",
+    "f3b7"
+   ],
+   "san": [
+    "Bc2",
+    "Nf6+",
+    "gxf6",
+    "Qxb7"
+   ],
+   "finalFen": "2r2rk1/1Q3p2/p3pp1p/1p6/8/P3P3/1Pb2PPP/R2R2K1 b - - 0 27",
+   "tags": [
+    "crushing",
+    "discoveredAttack",
+    "short"
+   ]
+  },
+  {
+   "id": "fLaC0~m",
+   "fen": "r2r2k1/1p3ppp/p3pq2/8/1P1n1B2/P3P2P/1Q3PP1/2R2RK1 w - - 0 25",
+   "moves": [
+    "f4c7",
+    "d4f3",
+    "g2f3",
+    "f6b2"
+   ],
+   "san": [
+    "Bc7",
+    "Nf3+",
+    "gxf3",
+    "Qxb2"
+   ],
+   "finalFen": "r2r2k1/1pB2ppp/p3p3/8/1P6/P3PP1P/1q3P2/2R2RK1 w - - 0 27",
+   "tags": [
+    "crushing",
+    "discoveredAttack",
+    "short"
+   ]
+  },
+  {
+   "id": "NIxjp",
+   "fen": "r1b1k2r/pppp2pp/5n2/b3q3/8/2PBP3/PP4PP/RNBQ1RK1 w kq - 3 11",
+   "moves": [
+    "b1d2",
+    "e5e3",
+    "g1h1",
+    "e3d3"
+   ],
+   "san": [
+    "Nd2",
+    "Qxe3+",
+    "Kh1",
+    "Qxd3"
+   ],
+   "finalFen": "r1b1k2r/pppp2pp/5n2/b7/8/2Pq4/PP1N2PP/R1BQ1R1K w kq - 0 13",
+   "tags": [
+    "crushing",
+    "fork",
+    "short"
+   ]
+  },
+  {
+   "id": "NIxjp~m",
+   "fen": "rnbq1rk1/pp4pp/2pbp3/8/B3Q3/5N2/PPPP2PP/R1B1K2R b KQ - 3 11",
+   "moves": [
+    "b8d7",
+    "e4e6",
+    "g8h8",
+    "e6d6"
+   ],
+   "san": [
+    "Nd7",
+    "Qxe6+",
+    "Kh8",
+    "Qxd6"
+   ],
+   "finalFen": "r1bq1r1k/pp1n2pp/2pQ4/8/B7/5N2/PPPP2PP/R1B1K2R b KQ - 0 13",
+   "tags": [
+    "crushing",
+    "fork",
+    "short"
+   ]
+  },
+  {
+   "id": "gO5Jg",
+   "fen": "2k2b2/1p3b1p/2p2p2/1p1qp3/6PN/1P2Q2P/P1P2P2/2KB4 w - - 1 28",
+   "moves": [
+    "h4f5",
+    "f8a3",
+    "c1b1",
+    "d5d1",
+    "e3c1",
+    "d1c1"
+   ],
+   "san": [
+    "Nf5",
+    "Ba3+",
+    "Kb1",
+    "Qxd1+",
+    "Qc1",
+    "Qxc1#"
+   ],
+   "finalFen": "2k5/1p3b1p/2p2p2/1p2pN2/6P1/bP5P/P1P2P2/1Kq5 w - - 0 31",
+   "tags": [
+    "mateIn3",
+    "mate",
+    "deflection",
+    "queensideAttack",
+    "long"
+   ]
+  },
+  {
+   "id": "gO5Jg~m",
+   "fen": "2kb4/p1p2p2/1p2q2p/6pn/1P1QP3/2P2P2/1P3B1P/2K2B2 b - - 1 28",
+   "moves": [
+    "h5f4",
+    "f1a6",
+    "c8b8",
+    "d4d8",
+    "e6c8",
+    "d8c8"
+   ],
+   "san": [
+    "Nf4",
+    "Ba6+",
+    "Kb8",
+    "Qxd8+",
+    "Qc8",
+    "Qxc8#"
+   ],
+   "finalFen": "1kQ5/p1p2p2/Bp5p/6p1/1P2Pn2/2P2P2/1P3B1P/2K5 b - - 0 31",
+   "tags": [
+    "mateIn3",
+    "mate",
+    "deflection",
+    "queensideAttack",
+    "long"
+   ]
+  },
+  {
+   "id": "Oiyfh",
+   "fen": "k2r1b2/ppR1p1p1/7r/4B2p/8/1P3B2/P2PK1PP/8 b - - 2 25",
+   "moves": [
+    "d8b8",
+    "f3b7",
+    "b8b7",
+    "c7c8",
+    "b7b8",
+    "c8b8"
+   ],
+   "san": [
+    "Rb8",
+    "Bxb7+",
+    "Rxb7",
+    "Rc8+",
+    "Rb8",
+    "Rxb8#"
+   ],
+   "finalFen": "kR3b2/p3p1p1/7r/4B2p/8/1P6/P2PK1PP/8 b - - 0 28",
+   "tags": [
+    "mateIn3",
+    "mate",
+    "sacrifice",
+    "fork",
+    "long"
+   ]
+  },
+  {
+   "id": "Oiyfh~m",
+   "fen": "8/p2pk1pp/1p3b2/8/4b2P/7R/PPr1P1P1/K2R1B2 w - - 2 25",
+   "moves": [
+    "d1b1",
+    "f6b2",
+    "b1b2",
+    "c2c1",
+    "b2b1",
+    "c1b1"
+   ],
+   "san": [
+    "Rb1",
+    "Bxb2+",
+    "Rxb2",
+    "Rc1+",
+    "Rb1",
+    "Rxb1#"
+   ],
+   "finalFen": "8/p2pk1pp/1p6/8/4b2P/7R/P3P1P1/Kr3B2 w - - 0 28",
+   "tags": [
+    "mateIn3",
+    "mate",
+    "sacrifice",
+    "fork",
+    "long"
+   ]
+  },
+  {
+   "id": "nAZo8",
+   "fen": "2kr1b2/Q1p2pp1/8/1bPpN1p1/8/2P5/Pr6/R3K3 b - - 0 23",
+   "moves": [
+    "g5g4",
+    "a7a8"
+   ],
+   "san": [
+    "g4",
+    "Qa8#"
+   ],
+   "finalFen": "Q1kr1b2/2p2pp1/8/1bPpN3/6p1/2P5/Pr6/R3K3 b - - 1 24",
+   "tags": [
+    "mateIn1",
+    "mate",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "nAZo8~m",
+   "fen": "r3k3/pR6/2p5/8/1BpPn1P1/8/q1P2PP1/2KR1B2 w - - 0 23",
+   "moves": [
+    "g4g5",
+    "a2a1"
+   ],
+   "san": [
+    "g5",
+    "Qa1#"
+   ],
+   "finalFen": "r3k3/pR6/2p5/6P1/1BpPn3/8/2P2PP1/q1KR1B2 w - - 1 24",
+   "tags": [
+    "mateIn1",
+    "mate",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "TiK0f",
+   "fen": "1kq5/pp3pQ1/2p5/4p3/4Pn1p/5P1P/1PP2P1K/5B2 b - - 0 38",
+   "moves": [
+    "c8c7",
+    "g7h8",
+    "c7c8",
+    "h8e5"
+   ],
+   "san": [
+    "Qc7",
+    "Qh8+",
+    "Qc8",
+    "Qxe5+"
+   ],
+   "finalFen": "1kq5/pp3p2/2p5/4Q3/4Pn1p/5P1P/1PP2P1K/5B2 b - - 0 40",
+   "tags": [
+    "crushing",
+    "deflection",
+    "short"
+   ]
+  },
+  {
+   "id": "TiK0f~m",
+   "fen": "5b2/1pp2p1k/5p1p/4pN1P/4P3/2P5/PP3Pq1/1KQ5 w - - 0 38",
+   "moves": [
+    "c1c2",
+    "g2h1",
+    "c2c1",
+    "h1e4"
+   ],
+   "san": [
+    "Qc2",
+    "Qh1+",
+    "Qc1",
+    "Qxe4+"
+   ],
+   "finalFen": "5b2/1pp2p1k/5p1p/4pN1P/4q3/2P5/PP3P2/1KQ5 w - - 0 40",
+   "tags": [
+    "crushing",
+    "deflection",
+    "short"
+   ]
+  },
+  {
+   "id": "Zk4Jr",
+   "fen": "3rr1k1/p5pp/2p5/8/1P1bbp2/P1PP1B2/6PP/RK3R2 w - - 0 28",
+   "moves": [
+    "c3d4",
+    "e4d3",
+    "b1b2",
+    "d3f1"
+   ],
+   "san": [
+    "cxd4",
+    "Bxd3+",
+    "Kb2",
+    "Bxf1"
+   ],
+   "finalFen": "3rr1k1/p5pp/2p5/8/1P1P1p2/P4B2/1K4PP/R4b2 w - - 0 30",
+   "tags": [
+    "crushing",
+    "fork",
+    "short"
+   ]
+  },
+  {
+   "id": "Zk4Jr~m",
+   "fen": "rk3r2/6pp/p1pp1b2/1p1BBP2/8/2P5/P5PP/3RR1K1 b - - 0 28",
+   "moves": [
+    "c6d5",
+    "e5d6",
+    "b8b7",
+    "d6f8"
+   ],
+   "san": [
+    "cxd5",
+    "Bxd6+",
+    "Kb7",
+    "Bxf8"
+   ],
+   "finalFen": "r4B2/1k4pp/p4b2/1p1p1P2/8/2P5/P5PP/3RR1K1 b - - 0 30",
+   "tags": [
+    "crushing",
+    "fork",
+    "short"
+   ]
+  },
+  {
+   "id": "umd5a",
+   "fen": "r4r1k/5p1p/5qp1/p3b1RP/1p3P2/8/PP1BQ3/2K4R w - - 0 32",
+   "moves": [
+    "g5e5",
+    "f6c6",
+    "c1d1",
+    "c6h1"
+   ],
+   "san": [
+    "Rxe5",
+    "Qc6+",
+    "Kd1",
+    "Qxh1+"
+   ],
+   "finalFen": "r4r1k/5p1p/6p1/p3R2P/1p3P2/8/PP1BQ3/3K3q w - - 0 34",
+   "tags": [
+    "crushing",
+    "fork",
+    "short"
+   ]
+  },
+  {
+   "id": "umd5a~m",
+   "fen": "2k4r/pp1bq3/8/1P3p2/P3B1rp/5QP1/5P1P/R4R1K b - - 0 32",
+   "moves": [
+    "g4e4",
+    "f3c3",
+    "c8d8",
+    "c3h8"
+   ],
+   "san": [
+    "Rxe4",
+    "Qc3+",
+    "Kd8",
+    "Qxh8+"
+   ],
+   "finalFen": "3k3Q/pp1bq3/8/1P3p2/P3r2p/6P1/5P1P/R4R1K b - - 0 34",
+   "tags": [
+    "crushing",
+    "fork",
+    "short"
+   ]
+  },
+  {
+   "id": "1nFrQ",
+   "fen": "8/1Pp3p1/8/2p5/2P5/5kbp/3p4/7K w - - 0 52",
+   "moves": [
+    "b7b8q",
+    "d2d1r"
+   ],
+   "san": [
+    "b8=Q",
+    "d1=R#"
+   ],
+   "finalFen": "1Q6/2p3p1/8/2p5/2P5/5kbp/8/3r3K w - - 0 53",
+   "tags": [
+    "mateIn1",
+    "mate",
+    "advancedPawn",
+    "promotion",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "1nFrQ~m",
+   "fen": "7k/3P4/5KBP/2p5/2P5/8/1pP3P1/8 b - - 0 52",
+   "moves": [
+    "b2b1q",
+    "d7d8r"
+   ],
+   "san": [
+    "b1=Q",
+    "d8=R#"
+   ],
+   "finalFen": "3R3k/8/5KBP/2p5/2P5/8/2P3P1/1q6 b - - 0 53",
+   "tags": [
+    "mateIn1",
+    "mate",
+    "advancedPawn",
+    "promotion",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "2WyFZ",
+   "fen": "3R3r/p1P1kp1b/4pnpp/7P/6P1/2p5/P4P2/3R2K1 b - - 0 31",
+   "moves": [
+    "c3c2",
+    "c7c8n"
+   ],
+   "san": [
+    "c2",
+    "c8=N#"
+   ],
+   "finalFen": "2NR3r/p3kp1b/4pnpp/7P/6P1/8/P1p2P2/3R2K1 b - - 0 32",
+   "tags": [
+    "mateIn1",
+    "mate",
+    "advancedPawn",
+    "promotion",
+    "underPromotion",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "2WyFZ~m",
+   "fen": "3r2k1/p4p2/2P5/6p1/7p/4PNPP/P1p1KP1B/3r3R w - - 0 31",
+   "moves": [
+    "c6c7",
+    "c2c1n"
+   ],
+   "san": [
+    "c7",
+    "c1=N#"
+   ],
+   "finalFen": "3r2k1/p1P2p2/8/6p1/7p/4PNPP/P3KP1B/2nr3R w - - 0 32",
+   "tags": [
+    "mateIn1",
+    "mate",
+    "advancedPawn",
+    "promotion",
+    "underPromotion",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "0Xyxz",
+   "fen": "6k1/p7/4pr2/2P3r1/4Bp1q/1Q3PpP/P4bP1/3R1R1K w - - 1 33",
+   "moves": [
+    "d1d7",
+    "h4h3",
+    "g2h3",
+    "g3g2",
+    "h1h2",
+    "g2f1n",
+    "h2h1",
+    "g5g1"
+   ],
+   "san": [
+    "Rd7",
+    "Qxh3+",
+    "gxh3",
+    "g2+",
+    "Kh2",
+    "gxf1=N+",
+    "Kh1",
+    "Rg1#"
+   ],
+   "finalFen": "6k1/p2R4/4pr2/2P5/4Bp2/1Q3P1P/P4b2/5nrK w - - 2 37",
+   "tags": [
+    "mateIn4",
+    "mate",
+    "advancedPawn",
+    "sacrifice",
+    "fork",
+    "promotion",
+    "underPromotion",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "0Xyxz~m",
+   "fen": "3r1r1k/p4Bp1/1q3pPp/4bP1Q/2p3R1/4PR2/P7/6K1 b - - 1 33",
+   "moves": [
+    "d8d2",
+    "h5h6",
+    "g7h6",
+    "g6g7",
+    "h8h7",
+    "g7f8n",
+    "h7h8",
+    "g4g8"
+   ],
+   "san": [
+    "Rd2",
+    "Qxh6+",
+    "gxh6",
+    "g7+",
+    "Kh7",
+    "gxf8=N+",
+    "Kh8",
+    "Rg8#"
+   ],
+   "finalFen": "5NRk/p4B2/1q3p1p/4bP2/2p5/4PR2/P2r4/6K1 b - - 2 37",
+   "tags": [
+    "mateIn4",
+    "mate",
+    "advancedPawn",
+    "sacrifice",
+    "fork",
+    "promotion",
+    "underPromotion",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "AB2ON",
+   "fen": "R7/P7/8/8/6k1/7p/r7/5K2 b - - 0 51",
+   "moves": [
+    "g4g3",
+    "a8g8",
+    "g3h2",
+    "a7a8r"
+   ],
+   "san": [
+    "Kg3",
+    "Rg8+",
+    "Kh2",
+    "a8=R"
+   ],
+   "finalFen": "R5R1/8/8/8/8/7p/r6k/5K2 b - - 0 53",
+   "tags": [
+    "crushing",
+    "advancedPawn",
+    "clearance",
+    "promotion",
+    "underPromotion",
+    "rookEndgame",
+    "short"
+   ]
+  },
+  {
+   "id": "AB2ON~m",
+   "fen": "5k2/R7/7P/6K1/8/8/p7/r7 w - - 0 51",
+   "moves": [
+    "g5g6",
+    "a1g1",
+    "g6h7",
+    "a2a1r"
+   ],
+   "san": [
+    "Kg6",
+    "Rg1+",
+    "Kh7",
+    "a1=R"
+   ],
+   "finalFen": "5k2/R6K/7P/8/8/8/8/r5r1 w - - 0 53",
+   "tags": [
+    "crushing",
+    "advancedPawn",
+    "clearance",
+    "promotion",
+    "underPromotion",
+    "rookEndgame",
+    "short"
+   ]
+  },
+  {
+   "id": "DzdfL",
+   "fen": "6k1/P5P1/1n4K1/8/8/8/8/8 b - - 2 68",
+   "moves": [
+    "b6c8",
+    "a7a8b",
+    "c8e7",
+    "g6f6"
+   ],
+   "san": [
+    "Nc8",
+    "a8=B",
+    "Ne7+",
+    "Kf6"
+   ],
+   "finalFen": "B5k1/4n1P1/5K2/8/8/8/8/8 b - - 2 70",
+   "tags": [
+    "crushing",
+    "advancedPawn",
+    "defensiveMove",
+    "promotion",
+    "underPromotion",
+    "short"
+   ]
+  },
+  {
+   "id": "DzdfL~m",
+   "fen": "8/8/8/8/8/1N4k1/p5p1/6K1 w - - 2 68",
+   "moves": [
+    "b3c1",
+    "a2a1b",
+    "c1e2",
+    "g3f3"
+   ],
+   "san": [
+    "Nc1",
+    "a1=B",
+    "Ne2+",
+    "Kf3"
+   ],
+   "finalFen": "8/8/8/8/8/5k2/4N1p1/b5K1 w - - 2 70",
+   "tags": [
+    "crushing",
+    "advancedPawn",
+    "defensiveMove",
+    "promotion",
+    "underPromotion",
+    "short"
+   ]
+  },
+  {
+   "id": "iLgxo",
+   "fen": "3B4/1pp5/p1b1B3/P3Q1N1/1P5k/2P5/R3R1p1/1q4K1 w - - 2 39",
+   "moves": [
+    "g1h2",
+    "g2g1b"
+   ],
+   "san": [
+    "Kh2",
+    "g1=B#"
+   ],
+   "finalFen": "3B4/1pp5/p1b1B3/P3Q1N1/1P5k/2P5/R3R2K/1q4b1 w - - 0 40",
+   "tags": [
+    "mateIn1",
+    "mate",
+    "advancedPawn",
+    "promotion",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "iLgxo~m",
+   "fen": "1Q4k1/r3r1P1/2p5/1p5K/p3q1n1/P1B1b3/1PP5/3b4 b - - 2 39",
+   "moves": [
+    "g8h7",
+    "g7g8b"
+   ],
+   "san": [
+    "Kh7",
+    "g8=B#"
+   ],
+   "finalFen": "1Q4B1/r3r2k/2p5/1p5K/p3q1n1/P1B1b3/1PP5/3b4 b - - 0 40",
+   "tags": [
+    "mateIn1",
+    "mate",
+    "advancedPawn",
+    "promotion",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "00ueM",
+   "fen": "2kr4/2pR4/2P1K1P1/8/8/p3n3/8/8 b - - 1 49",
+   "moves": [
+    "a3a2",
+    "d7d8",
+    "c8d8",
+    "g6g7",
+    "a2a1q",
+    "g7g8q"
+   ],
+   "san": [
+    "a2",
+    "Rxd8+",
+    "Kxd8",
+    "g7",
+    "a1=Q",
+    "g8=Q#"
+   ],
+   "finalFen": "3k2Q1/2p5/2P1K3/8/8/4n3/8/q7 b - - 0 52",
+   "tags": [
+    "mateIn3",
+    "mate",
+    "advancedPawn",
+    "promotion",
+    "long"
+   ]
+  },
+  {
+   "id": "00ueM~m",
+   "fen": "8/8/P3N3/8/8/2p1k1p1/2Pr4/2KR4 w - - 1 49",
+   "moves": [
+    "a6a7",
+    "d2d1",
+    "c1d1",
+    "g3g2",
+    "a7a8q",
+    "g2g1q"
+   ],
+   "san": [
+    "a7",
+    "Rxd1+",
+    "Kxd1",
+    "g2",
+    "a8=Q",
+    "g1=Q#"
+   ],
+   "finalFen": "Q7/8/4N3/8/8/2p1k3/2P5/3K2q1 w - - 0 52",
+   "tags": [
+    "mateIn3",
+    "mate",
+    "advancedPawn",
+    "promotion",
+    "long"
+   ]
+  },
+  {
+   "id": "col01",
+   "fen": "r1bq1r1k/1p2bp1n/p1n1p2Q/8/3P3B/2N5/PP2BPPP/2R2RK1 b - - 0 1",
+   "moves": [
+    "a6a5",
+    "h4f6"
+   ],
+   "san": [
+    "a5",
+    "Bf6+"
+   ],
+   "finalFen": "r1bq1r1k/1p2bp1n/2n1pB1Q/p7/3P4/2N5/PP2BPPP/2R2RK1 b - - 1 2",
+   "tags": [
+    "crushing",
+    "collinearMove",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "col01~m",
+   "fen": "2r2rk1/pp2bppp/2n5/3p3b/8/P1N1P2q/1P2BP1N/R1BQ1R1K w - - 0 1",
+   "moves": [
+    "a3a4",
+    "h5f3"
+   ],
+   "san": [
+    "a4",
+    "Bf3+"
+   ],
+   "finalFen": "2r2rk1/pp2bppp/2n5/3p4/P7/2N1Pb1q/1P2BP1N/R1BQ1R1K w - - 1 2",
+   "tags": [
+    "crushing",
+    "collinearMove",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "col02",
+   "fen": "3r2k1/1p3ppp/2p1p3/p3P2b/Pb2PP2/1QN3Pq/1P2B2P/5R1K w - - 0 23",
+   "moves": [
+    "f1d1",
+    "d8d2",
+    "d1d2",
+    "h5f3",
+    "e2f3",
+    "h3f1"
+   ],
+   "san": [
+    "Rd1",
+    "Rd2",
+    "Rxd2",
+    "Bf3+",
+    "Bxf3",
+    "Qf1#"
+   ],
+   "finalFen": "6k1/1p3ppp/2p1p3/p3P3/Pb2PP2/1QN2BP1/1P1R3P/5q1K w - - 1 26",
+   "tags": [
+    "mateIn3",
+    "mate",
+    "sacrifice",
+    "collinearMove",
+    "kingsideAttack",
+    "long"
+   ]
+  },
+  {
+   "id": "col02~m",
+   "fen": "5r1k/1p2b2p/1qn3pQ/pB2pp2/P3p2B/2P1P3/1P3PPP/3R2K1 b - - 0 23",
+   "moves": [
+    "f8d8",
+    "d1d7",
+    "d8d7",
+    "h4f6",
+    "e7f6",
+    "h6f8"
+   ],
+   "san": [
+    "Rd8",
+    "Rd7",
+    "Rxd7",
+    "Bf6+",
+    "Bxf6",
+    "Qf8#"
+   ],
+   "finalFen": "5Q1k/1p1r3p/1qn2bp1/pB2pp2/P3p3/2P1P3/1P3PPP/6K1 b - - 1 26",
+   "tags": [
+    "mateIn3",
+    "mate",
+    "sacrifice",
+    "collinearMove",
+    "kingsideAttack",
+    "long"
+   ]
+  },
+  {
+   "id": "col03",
+   "fen": "2b1k2r/pp2P3/2p3RQ/3r4/5P2/7P/Pq4PK/4R3 b - - 2 40",
+   "moves": [
+    "d5d2",
+    "h6h5"
+   ],
+   "san": [
+    "Rd2",
+    "Qh5"
+   ],
+   "finalFen": "2b1k2r/pp2P3/2p3R1/7Q/5P2/7P/Pq1r2PK/4R3 b - - 4 41",
+   "tags": [
+    "crushing",
+    "collinearMove",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "col03~m",
+   "fen": "4r3/pQ4pk/7p/5p2/3R4/2P3rq/PP2p3/2B1K2R w - - 2 40",
+   "moves": [
+    "d4d7",
+    "h3h4"
+   ],
+   "san": [
+    "Rd7",
+    "Qh4"
+   ],
+   "finalFen": "4r3/pQ1R2pk/7p/5p2/7q/2P3r1/PP2p3/2B1K2R w - - 4 41",
+   "tags": [
+    "crushing",
+    "collinearMove",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "col04",
+   "fen": "4k3/8/8/8/1r5Q/8/8/R5K1 w - - 0 1",
+   "moves": [
+    "a1e1",
+    "b4e4"
+   ],
+   "san": [
+    "Re1+",
+    "Re4"
+   ],
+   "finalFen": "4k3/8/8/8/4r2Q/8/8/4R1K1 w - - 2 2",
+   "tags": [
+    "crushing",
+    "defensiveMove",
+    "queenRookEndgame",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "col04~m",
+   "fen": "r5k1/8/8/1R5q/8/8/8/4K3 b - - 0 1",
+   "moves": [
+    "a8e8",
+    "b5e5"
+   ],
+   "san": [
+    "Re8+",
+    "Re5"
+   ],
+   "finalFen": "4r1k1/8/8/4R2q/8/8/8/4K3 b - - 2 2",
+   "tags": [
+    "crushing",
+    "defensiveMove",
+    "queenRookEndgame",
+    "oneMove"
+   ]
+  }
+ ]
+}

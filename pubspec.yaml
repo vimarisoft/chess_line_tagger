@@ -1,0 +1,16 @@
+name: chess_line_tagger
+description: Classifies chess tactical lines with Lichess puzzle themes (fork, pin, mateIn2, ...). A Dart port of the lichess-puzzler tagger on top of dartchess.
+version: 0.1.0
+repository: https://github.com/vimarisoft/chess_line_tagger
+issue_tracker: https://github.com/vimarisoft/chess_line_tagger/issues
+publish_to: none
+
+environment:
+  sdk: ^3.3.0
+
+dependencies:
+  dartchess: ^0.15.0
+  meta: ^1.8.0
+
+dev_dependencies:
+  test: ^1.25.0

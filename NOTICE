@@ -1,0 +1,20 @@
+chess_line_tagger
+Copyright (C) 2026 vimarisoft
+
+This library is a Dart port of the tagger of lichess-puzzler
+(https://github.com/ornicar/lichess-puzzler), files tagger/cook.py,
+tagger/util.py, tagger/model.py and tagger/zugzwang.py. It is an independent
+port, not affiliated with or endorsed by Lichess. It is a modified version
+of that code, translated to Dart in 2026.
+
+lichess-puzzler is licensed under the GNU Affero General Public License,
+version 3. Copyright (C) the lichess-puzzler authors.
+
+The test lines in test/fixtures/lines.json come from tagger/test.py of
+lichess-puzzler.
+
+This library depends on dartchess (https://github.com/lichess-org/dartchess),
+licensed under the GNU General Public License, version 3.
+
+chess_line_tagger is distributed under the GNU Affero General Public License,
+version 3 (see LICENSE).

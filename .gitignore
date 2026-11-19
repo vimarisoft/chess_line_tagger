@@ -1,0 +1,13 @@
+# Dart tooling
+.dart_tool/
+build/
+.packages
+
+# Libraries do not commit the lockfile
+pubspec.lock
+
+# Editors and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
