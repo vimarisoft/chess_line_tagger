@@ -106,6 +106,12 @@ holds what the original `util.py` and python-chess compute (defenders, pins, pse
 moves, trapped pieces, legal move counts) for every piece of every position of those lines. To regenerate
 both see the header of `tool/gen_fixtures.py`.
 
+## AI assistance
+
+This port was written mainly by [Claude](https://claude.ai) (Anthropic),
+and the author guided the API design and reviews and maintains the result.
+Many thanks to Claude for the work.
+
 ## License
 
 AGPL-3.0, see `LICENSE`. This library is derived from lichess-puzzler (AGPL-3.0)
